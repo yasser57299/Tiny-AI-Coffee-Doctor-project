@@ -1,0 +1,42 @@
+class,image_a,split_a,image_b,split_b,phash_hamming_distance
+Miner,datasets/Miner/1 (10003).jpg,train,datasets/Miner/1 (10005).jpg,test,2
+Miner,datasets/Miner/1 (10025).jpg,validation,datasets/Miner/1 (10026).jpg,train,2
+Miner,datasets/Miner/1 (10039).jpg,validation,datasets/Miner/1 (10040).jpg,train,2
+Miner,datasets/Miner/1 (10041).jpg,test,datasets/Miner/1 (10042).jpg,train,2
+Miner,datasets/Miner/1 (10059).jpg,train,datasets/Miner/1 (10060).jpg,validation,2
+Miner,datasets/Miner/1 (10063).jpg,train,datasets/Miner/1 (10064).jpg,test,2
+Miner,datasets/Miner/1 (10067).jpg,train,datasets/Miner/1 (10077).jpg,test,2
+Miner,datasets/Miner/1 (10075).jpg,validation,datasets/Miner/1 (10076).jpg,train,2
+Miner,datasets/Miner/1 (10119).jpg,train,datasets/Miner/1 (10120).jpg,test,2
+Miner,datasets/Miner/1 (10123).jpg,train,datasets/Miner/1 (10124).jpg,validation,2
+Miner,datasets/Miner/1 (10125).jpg,test,datasets/Miner/1 (10126).jpg,train,2
+Miner,datasets/Miner/1 (10137).jpg,train,datasets/Miner/1 (10138).jpg,validation,2
+Miner,datasets/Miner/1 (10265).jpg,validation,datasets/Miner/1 (10266).jpg,train,2
+Miner,datasets/Miner/1 (10339).jpg,train,datasets/Miner/1 (10340).jpg,test,2
+Miner,datasets/Miner/1 (10373).jpg,train,datasets/Miner/1 (10374).jpg,test,2
+Miner,datasets/Miner/1 (10407).jpg,train,datasets/Miner/1 (10408).jpg,validation,2
+Miner,datasets/Miner/1 (10419).jpg,validation,datasets/Miner/1 (10420).jpg,test,2
+Miner,datasets/Miner/1 (10421).jpg,validation,datasets/Miner/1 (10422).jpg,train,2
+Miner,datasets/Miner/1 (10609).jpg,validation,datasets/Miner/1 (12731).jpg,train,2
+Miner,datasets/Miner/1 (10665).jpg,validation,datasets/Miner/1 (10666).jpg,test,2
+Miner,datasets/Miner/1 (10667).jpg,test,datasets/Miner/1 (10668).jpg,train,2
+Miner,datasets/Miner/1 (10741).jpg,test,datasets/Miner/1 (10742).jpg,train,2
+Miner,datasets/Miner/1 (10959).jpg,validation,datasets/Miner/1 (10960).jpg,train,2
+Miner,datasets/Miner/1 (11089).jpg,train,datasets/Miner/1 (11090).jpg,validation,2
+Miner,datasets/Miner/1 (11101).jpg,validation,datasets/Miner/1 (11102).jpg,train,2
+Miner,datasets/Miner/1 (11123).jpg,validation,datasets/Miner/1 (11124).jpg,train,2
+Miner,datasets/Miner/1 (11295).jpg,train,datasets/Miner/1 (11296).jpg,validation,2
+Miner,datasets/Miner/1 (11369).jpg,test,datasets/Miner/1 (11370).jpg,train,2
+Miner,datasets/Miner/1 (11383).jpg,train,datasets/Miner/1 (11384).jpg,test,2
+Miner,datasets/Miner/1 (11461).jpg,train,datasets/Miner/1 (11462).jpg,test,2
+Miner,datasets/Miner/1 (11463).jpg,validation,datasets/Miner/1 (11464).jpg,train,2
+Miner,datasets/Miner/1 (11523).jpg,validation,datasets/Miner/1 (11524).jpg,train,2
+Miner,datasets/Miner/1 (11577).jpg,validation,datasets/Miner/1 (11578).jpg,train,2
+Miner,datasets/Miner/1 (11635).jpg,train,datasets/Miner/1 (11636).jpg,test,2
+Rust,datasets/Leaf rust/1 (113).jpg,train,datasets/Leaf rust/1 (114).jpg,test,2
+Rust,datasets/Leaf rust/1 (137).jpg,train,datasets/Leaf rust/1 (140).jpg,validation,2
+Rust,datasets/Leaf rust/1 (149).jpg,train,datasets/Leaf rust/1 (152).jpg,test,2
+Rust,datasets/Leaf rust/1 (219).jpg,train,datasets/Leaf rust/1 (221).jpg,test,2
+Rust,datasets/Leaf rust/1 (354).jpg,train,datasets/Leaf rust/1 (356).jpg,test,2
+Rust,datasets/Leaf rust/1 (66).jpg,validation,datasets/Leaf rust/1 (80).jpg,train,2
+Cercospora,datasets/Cerscospora/4 (874).jpg,validation,datasets/Cerscospora/4 (875).jpg,train,2

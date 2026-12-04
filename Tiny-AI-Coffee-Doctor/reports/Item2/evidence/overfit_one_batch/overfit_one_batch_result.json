@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "batch_size": 15,
+  "steps": 4,
+  "initial_loss": 1.7598934173583984,
+  "initial_accuracy": 0.13333334028720856,
+  "final_loss": 0.020651880651712418,
+  "final_accuracy": 1.0,
+  "criterion": "accuracy=1.0 and CE<=0.05 within 300 steps",
+  "seconds": 3.6305727240001033,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "scope": "fixed training batch only; no historical weights altered; no reserved test inference"
+}

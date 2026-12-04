@@ -1,0 +1,32 @@
+{
+  "status": "PROVISIONAL \u2014 ORIGINAL-PHOTOGRAPH LINEAGE NOT VERIFIED",
+  "seed": 42,
+  "dataset": "JMuBEN + JMuBEN2",
+  "zip_path": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/datasets.zip",
+  "audited_readable_files": 58549,
+  "unique_file_sha256_values": 3756,
+  "unique_pixel_image_representatives": 3756,
+  "eligible_unique_representatives": 3756,
+  "quarantined_perceptual_conflict_representatives": 0,
+  "exact_duplicate_extra_copies_excluded": 54793,
+  "unique_representatives_per_class": {
+    "Healthy": 62,
+    "Miner": 1639,
+    "Rust": 1042,
+    "Cercospora": 322,
+    "Phoma": 691
+  },
+  "split_counts": {
+    "train": 2646,
+    "validation": 552,
+    "test": 558
+  },
+  "cross_split_near_phash_review_pairs": 41,
+  "limitations": [
+    "Different hashes may still originate from the same original photograph.",
+    "An identical perceptual hash is not an authoritative source-photo identifier.",
+    "A two-bit pHash review cannot detect all crops, color changes, or other augmentations.",
+    "The reserved test set is provisional, not an independently collected field benchmark.",
+    "Class Healthy has very few unique digital files relative to its published image count."
+  ]
+}

@@ -1,0 +1,6 @@
+label,test,train,validation
+Healthy,11,41,10
+Miner,243,1128,216
+Rust,156,724,154
+Cercospora,45,231,44
+Phoma,103,483,105

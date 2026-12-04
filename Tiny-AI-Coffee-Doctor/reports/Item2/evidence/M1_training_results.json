@@ -1,0 +1,111 @@
+{
+  "status": "PROVISIONAL VALIDATION \u2014 NOT AN INDEPENDENT TEST RESULT",
+  "created_utc": "2026-10-30T23:16:11.052361+00:00",
+  "experiment": "M1",
+  "architecture": "MobileNetV3-Small with final-feature CBAM",
+  "cbam_attention_enabled": true,
+  "data_source": "JMuBEN + JMuBEN2 exact-deduplicated provisional split",
+  "source_split_manifest": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/exact_dedup_split/provisional_unique_split_manifest.csv",
+  "shared_clean_train_validation_manifest": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/M0_M1_comparison/shared_clean_train_validation_manifest.csv",
+  "class_names": [
+    "Healthy",
+    "Miner",
+    "Rust",
+    "Cercospora",
+    "Phoma"
+  ],
+  "seed": 42,
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "train_count": 2607,
+  "validation_count": 529,
+  "reserved_test_count": 558,
+  "train_class_counts": {
+    "Healthy": 41,
+    "Miner": 1128,
+    "Rust": 724,
+    "Cercospora": 231,
+    "Phoma": 483
+  },
+  "validation_class_counts": {
+    "Healthy": 10,
+    "Miner": 216,
+    "Rust": 154,
+    "Cercospora": 44,
+    "Phoma": 105
+  },
+  "quarantined_train_validation_count": 62,
+  "suspected_cross_split_near_phash_pairs": 41,
+  "head_epochs_requested": 5,
+  "fine_tune_epochs_requested": 10,
+  "epochs_completed": 9,
+  "best_stage": "head",
+  "best_epoch_in_stage": 3,
+  "validation_accuracy": 0.9584120982986768,
+  "validation_macro_f1": 0.9581786310225487,
+  "validation_classification_report": {
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "Miner": {
+      "precision": 0.9681818181818181,
+      "recall": 0.9861111111111112,
+      "f1-score": 0.9770642201834863,
+      "support": 216.0
+    },
+    "Rust": {
+      "precision": 1.0,
+      "recall": 0.9025974025974026,
+      "f1-score": 0.9488054607508533,
+      "support": 154.0
+    },
+    "Cercospora": {
+      "precision": 0.8461538461538461,
+      "recall": 1.0,
+      "f1-score": 0.9166666666666666,
+      "support": 44.0
+    },
+    "Phoma": {
+      "precision": 0.9351851851851852,
+      "recall": 0.9619047619047619,
+      "f1-score": 0.9483568075117371,
+      "support": 105.0
+    },
+    "accuracy": 0.9584120982986768,
+    "macro avg": {
+      "precision": 0.9499041699041699,
+      "recall": 0.970122655122655,
+      "f1-score": 0.9581786310225487,
+      "support": 529.0
+    },
+    "weighted avg": {
+      "precision": 0.961346855203188,
+      "recall": 0.9584120982986768,
+      "f1-score": 0.9585495475185826,
+      "support": 529.0
+    }
+  },
+  "parameter_count": 1564551,
+  "state_dict_size_mib": 6.0895233154296875,
+  "training_seconds": 162.18796458900033,
+  "checkpoint_path": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/M0_M1_comparison/M1_best_state_dict.pt",
+  "torch_version": "2.11.0+cu130",
+  "warnings": [
+    "Original-source photograph and augmentation lineage remain unverified.",
+    "Perceptually similar cross-split candidates were not resolved by source-photo metadata.",
+    "Only train/validation endpoints of suspect pairs were excluded.",
+    "The reserved test set was not used in model selection or evaluation.",
+    "The Healthy class has only 62 digitally unique images in the available archive.",
+    "This is a provisional validation result, not independently verified generalization."
+  ],
+  "cpu_latency_median_ms": 14.346762000059243,
+  "cpu_latency_p95_ms": 34.37884780018975,
+  "cpu_threads": 2,
+  "cpu_host_architecture": "x86_64"
+}
