@@ -1,0 +1,36 @@
+{
+  "format": "QDQ",
+  "activation_type": "QUInt8",
+  "weight_type": "QInt8",
+  "bias_type": "int32",
+  "per_channel": false,
+  "reduce_range": false,
+  "calibrate_method": "MinMax",
+  "activation_symmetric": false,
+  "weight_symmetric": true,
+  "calibration_execution_provider": "CPUExecutionProvider",
+  "op_types_to_quantize": [
+    "Gemm",
+    "MatMul"
+  ],
+  "nodes_to_quantize": [
+    "/classifier/classifier.0/Gemm",
+    "/classifier/classifier.3/Gemm"
+  ],
+  "calibration_samples": 200,
+  "calibration_class_frequency": {
+    "Healthy": 40,
+    "Miner": 40,
+    "Rust": 40,
+    "Cercospora": 40,
+    "Phoma": 40
+  },
+  "calibration_source_frequency": {
+    "JMuBEN": 88,
+    "BRACOL": 112
+  },
+  "calibration_manifest_sha256": "ba05d68422e10d8b9b39f005f7fb3e54f600b630471070ba345e38c7f89c738f",
+  "m1_checkpoint_sha256": "1137510efd4771e208222a0e03585ea927bfb1a081867c5a7294d3ee7f797c1f",
+  "parent_onnx_sha256": "c1d1107cb98d8c1ec3a3f239237238f32a9c60877824f112f209c4706809b462",
+  "historical_method_evidence": "Phase 5 and 6 records and historical graph: classifier-only static QDQ, 200 training images, per-tensor UINT8 activations and INT8 weights. v15 fixes MinMax, full weight range and activation/weight symmetry explicitly."
+}

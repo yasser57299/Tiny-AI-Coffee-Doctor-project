@@ -1,0 +1,7 @@
+{
+  "model": "rust_severity_historical",
+  "onnx": "models/severity.onnx",
+  "sha256": "c583f25a714e3f585b11350ab2b0dc9df0af9d83f5d091ad748f0a3dd4aa8750",
+  "classes": ["rust_level_1", "rust_level_2", "rust_level_3", "rust_level_4"],
+  "source_checkpoint_sha256": "83c192168541b04f88be934620f98c07a45eb0e214c44e732efe404766056ac0"
+}

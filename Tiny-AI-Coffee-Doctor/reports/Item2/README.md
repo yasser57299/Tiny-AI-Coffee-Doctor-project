@@ -1,27 +1,15 @@
-# Tiny AI Coffee Doctor — Item 2 evidence workspace
+# Tiny AI Coffee Doctor · Item 2
 
-CS4085 | Milestones 1 and 2 | AI-assisted review materials, not a finished team-authored report.
+## Original evidence
 
-## Files
-- `Milestone1_Related_Work_and_Dataset.pdf`: report outline, source/license checks, real dataset statistics and splits.
-- `Milestone2_Technical_Approach.pdf`: model diagram, block profile, historical baseline evidence and experimental plan.
-- `Literature_Comparison_Table.pdf`: seven source-based paper summaries for team verification.
-- `Architecture_Diagram.png`: shape-checked M0 diagram.
-- `evidence/`: original saved results and manifests, derived counts/profile and loss plots.
-- `code/verify_splits.py`: reproduce manifest-level checks without generating a new split.
-- `Item2_Baseline_Check.ipynb`: Colab fixed-training-batch diagnostic; completed (PASS).
+- [Milestone 1: Related work and datasets](https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/c75e09cdf05f462fc6fcc70646c7744439cb5e45/Tiny-AI-Coffee-Doctor/reports/Item2/Milestone1_Related_Work_and_Dataset.pdf), [literature comparison](https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/c75e09cdf05f462fc6fcc70646c7744439cb5e45/Tiny-AI-Coffee-Doctor/reports/Item2/Literature_Comparison_Table.pdf) and [architecture diagram](https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/c75e09cdf05f462fc6fcc70646c7744439cb5e45/Tiny-AI-Coffee-Doctor/reports/Item2/Architecture_Diagram.png).
+- [Milestone 2: Technical approach](https://github.com/yasser57299/Tiny-AI-Coffee-Doctor-project/blob/c75e09cdf05f462fc6fcc70646c7744439cb5e45/Tiny-AI-Coffee-Doctor/reports/Item2/Milestone2_Technical_Approach.pdf), [fixed-batch diagnostic source listing](Item2_Baseline_Check.ipynb), [train/validation-only verifier](code/verify_splits.py) and [historical split summary](evidence/split_summary.json).
+- The original fixed-batch sanity check passed on 15 training images, seed 42. Historical internal validation results stay in their original split and evaluation context.
 
-## Reproduction
-1. Download JMuBEN v1 (https://doi.org/10.17632/t2r6rszp5c.1) and JMuBEN2 v1 (https://doi.org/10.17632/tgv3zb82nd.1), both CC BY 4.0. Retain attribution and archive paths; RoCoLe v2 (https://doi.org/10.17632/c5yvn32dzg.2) is a separate extension.
-2. `pip install pandas`, then `python code/verify_splits.py` from this folder. This checks saved IDs and class counts, not original-photo independence.
-3. Use the original data-preparation and training notebooks (not included here; obtain from the team) to reproduce the historical run. Do not replace original preprocessing or rerun reserved tests.
-4. Run the new Colab diagnostic using the existing Drive archive and training manifest. The completed result is archived in `evidence/overfit_one_batch/`. No rerun is required.
+## Final addendum
 
-## Fixed-batch diagnostic (completed)
-PASS: 15 training images (3 per class), seed 42, Tesla T4, 4 steps, accuracy 13.33% to 100%, cross-entropy 1.75989 to 0.02065. All sample hashes match the training manifest. This checks implementation trainability, not external accuracy. Historical weights and reserved test were not used.
+The matched v15 development comparisons complete E1–E3. E4 v17 completed the Milestone 2 comparison between full CBAM and a version with the spatial gate removed. The original milestone PDF still records the plan as of its publication. See the [updated Item 2 addendum](FINAL_RESULTS_ADDENDUM.md), [final results](../Release_v1.1/RESULTS.md) and [course requirement audit](../Release_v1.1/COURSE_REQUIREMENTS.md).
 
-## Research status
-Historical M0 validation: accuracy 97.73%, macro-F1 98.08%; M1 and M2 historical comparison is validation-only. Original-photo and plant independence are unresolved. Do not tune using the frozen test.
+The [Phase 15 CPU benchmark](../Release_v1.1/MEMORY_BENCHMARK.md) fills the matched inference-memory evidence gap.
 
-## Before submitting
-Read and verify seven papers; complete the report in your own words, cite AI use, verify the 25% limit, confirm actual contributions and instructor access. Obtain original M0/data-preparation notebooks; the one-batch check is complete. Use the course AI mentor to check understanding and respond to its questions. A separate Blackboard slot was not confirmed; ask the instructor about submission method and share PDF/GitHub as required.
+The development split verifier requires the dedicated private train/validation CSV via `--train-validation-csv`. Row-level split artifacts are archived privately. The historical split summary preserves recorded counts.

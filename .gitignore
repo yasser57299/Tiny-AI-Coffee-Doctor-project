@@ -26,3 +26,38 @@ venv/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Private local artifacts
+data_cache/
+external_lockbox/
+locked_tests/
+peruphyto_extracted/
+runtime/
+runtime_gpu/
+runtime_torch/
+*.log
+*.rar
+*.7z
+*.pfx
+*.key
+*.pem
+credentials.json
+service-account*.json
+
+# Exact reviewed ONNX paths, after the general models/ and *.onnx rules
+!/Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/
+/Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/*
+!/Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/M2_recovery_v15.onnx
+!/Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/severity.onnx
+!/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/
+/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/*
+!/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/M0_recovery_v15.onnx
+!/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/M1_recovery_v15.onnx
+!/Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/E4_recovery_v17.onnx
+
+# Private legacy split identities
+/Tiny-AI-Coffee-Doctor/reports/Item2/evidence/provisional_unique_split_manifest.csv
+/Tiny-AI-Coffee-Doctor/reports/Item2/evidence/near_phash_cross_split_review.csv
+/Tiny-AI-Coffee-Doctor/reports/Item2/evidence/shared_clean_train_validation_manifest.csv
+/Tiny-AI-Coffee-Doctor/reports/Item2/evidence/shared_quarantined_near_matches.csv
+/Tiny-AI-Coffee-Doctor/reports/Item2/evidence/overfit_one_batch/fixed_training_batch_manifest.csv

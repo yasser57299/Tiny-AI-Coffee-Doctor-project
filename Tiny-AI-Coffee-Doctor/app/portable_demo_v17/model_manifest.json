@@ -1,0 +1,36 @@
+{
+  "release": "portable_demo_v17.3",
+  "purpose": "Educational research prototype",
+  "models": [
+    {
+      "file": "models/M2_recovery_v15.onnx",
+      "bytes": 4501942,
+      "sha256": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62",
+      "source": "phase8-v15/models/M2_recovery_v15.onnx",
+      "parent_onnx_sha256": "c1d1107cb98d8c1ec3a3f239237238f32a9c60877824f112f209c4706809b462",
+      "opset": 17,
+      "classes": [
+        "Healthy",
+        "Miner",
+        "Rust",
+        "Cercospora",
+        "Phoma"
+      ]
+    },
+    {
+      "file": "models/severity.onnx",
+      "bytes": 6097447,
+      "sha256": "c583f25a714e3f585b11350ab2b0dc9df0af9d83f5d091ad748f0a3dd4aa8750",
+      "source": "results/recovery_v11/portable_demo_v11/severity.onnx",
+      "source_checkpoint_sha256": "83c192168541b04f88be934620f98c07a45eb0e214c44e732efe404766056ac0",
+      "default_enabled": false,
+      "classes": [
+        "rust_level_1",
+        "rust_level_2",
+        "rust_level_3",
+        "rust_level_4"
+      ]
+    }
+  ],
+  "model_payload_origin": "portable_demo_v16"
+}

@@ -1,0 +1,40 @@
+{
+  "release": "portable_demo_v17",
+  "baseline": "portable_demo_v16",
+  "unchanged_v16_payload": {
+    "app.py": "d8fbccb34210d539c3f0fa79d2f21f571a73bcf8de1c21acde9b5f0781083366",
+    "requirements.txt": "cc253ce4c0d049c5e8dfabeb201d109e409ed31ee992a7d02f37e3f0ece334b2",
+    "pipeline_config.json": "c415475921efab8cd839f9a8d8e9d1c8f67aea92bbe31556e2e40e987e78eb70",
+    "model_manifest.json": "694aed1794c39809789f6d780cfd20033c72a9bef8473482ddd6d0004161270e",
+    "severity_config.json": "7aabd1945e11d5bf53deca7807a0913bf9cb695edea3816f01c1d6d5667049da",
+    "severity.py": "134f22355acf15a08dfa23c735f9fdbc90ec19d8ca10717fc8dc4c4d7f8a49f2",
+    "models/M2_recovery_v15.onnx": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62",
+    "models/severity.onnx": "c583f25a714e3f585b11350ab2b0dc9df0af9d83f5d091ad748f0a3dd4aa8750",
+    "static/app.js": "d1bf6112c5151b5e11b21b74dfd7d802cb22310111ea0ad10a0a96d031d58ea1"
+  },
+  "approved_logo_original_sha256": "11e0594a4f15ec6c2e427baa68c54a8c00457dc8917da169b4b1b72dd0306e0c",
+  "asset_bytes": {
+    "approved-logo-original.png": 853144,
+    "coffee-doctor-logo.webp": 111702,
+    "favicon.png": 7000
+  },
+  "asset_sha256": {
+    "approved-logo-original.png": "11e0594a4f15ec6c2e427baa68c54a8c00457dc8917da169b4b1b72dd0306e0c",
+    "coffee-doctor-logo.webp": "96da6a38c90a47dd0c4f41ed6bce80dae6f9c830fdf876aa5f1300cc2e74b79d",
+    "favicon.png": "3eae9321c45d0ceb241fad9b6a355241e8e1b9d23699e7c04ef180d05ba94682"
+  },
+  "macro_f1_verified_pct": {
+    "bracol_heldout": [
+      "80.64",
+      "81.79",
+      "81.90",
+      "78.06"
+    ],
+    "peruphyto_heldout": [
+      "69.77",
+      "83.08",
+      "83.02",
+      "70.73"
+    ]
+  }
+}

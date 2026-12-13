@@ -1,0 +1,53 @@
+{
+  "freeze_sha256": "97a206deb9d983df5dd8634da390c47e393aaaf3ed73592b22c626659a84ac79",
+  "checkpoint_selection": "BRACOL validation only",
+  "models": {
+    "M0_recovery": "6199e81bc5b9271eda953f5a07ea9d127f9db3960f268ffedc9649356b3d23f7",
+    "M1_recovery": "c1d1107cb98d8c1ec3a3f239237238f32a9c60877824f112f209c4706809b462",
+    "M2_recovery": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62"
+  },
+  "labels": [
+    "Healthy",
+    "Miner",
+    "Rust",
+    "Cercospora",
+    "Phoma"
+  ],
+  "role_n": {
+    "bracol_heldout": 219,
+    "peruphyto_heldout": 998
+  },
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700F",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "runtime": "1.22.1",
+  "provider": "CPUExecutionProvider",
+  "intra_op_threads": 1,
+  "inter_op_threads": 1,
+  "execution": "sequential",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "spin_wait": false,
+  "io_batch_size": 1,
+  "fp32_parity_acceptance": {
+    "atol": 0.0005,
+    "rtol": 0.0001,
+    "max_abs_probability_error": 0.0001,
+    "note": "Full optimized CPU kernels have greater FP32 roundoff than EXTENDED. Threshold set using validation probes before held-out inference."
+  },
+  "latency_conditions": {
+    "sample_rule": "24 per development source, sorted by the seeded image SHA hash",
+    "warmup_runs_each_model_each_round": 20,
+    "rounds": 6,
+    "order": "six permutations of three models; equal positions. Same 48 input tensors in every round.",
+    "timer": "perf_counter_ns around session.run only, excluding preprocessing/model load."
+  },
+  "bootstrap": {
+    "reps": 2000,
+    "paired": true,
+    "strata": "source and ground truth",
+    "unit": "image",
+    "interval": "2.5th and 97.5th percentiles"
+  },
+  "preprocessing": "EXIF RGB, whole-leaf aspect-preserving 224 fit with centered ImageNet-mean padding, RGB ImageNet normalization",
+  "historical_results": "saved predictions only, no historical graph runs",
+  "external_lockbox": false
+}

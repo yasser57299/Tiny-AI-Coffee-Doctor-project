@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "development_image_count": 25,
+  "identical_v16_v17_http_responses": 25,
+  "identical_phase11_browser_responses": 25,
+  "max_score_delta": 0,
+  "default_severity_disabled": true,
+  "tested_viewports": [
+    "1440 × 1000",
+    "390 × 844"
+  ],
+  "screenshots": {
+    "desktop_prediction.png": {
+      "viewport_and_page_pixels": [
+        1440,
+        1753
+      ],
+      "sha256": "3c21161aa1d092a28e812ad0f200f0403251e4a3a19ed679e36211c01b4065b7"
+    },
+    "desktop_research.png": {
+      "viewport_and_page_pixels": [
+        1440,
+        1880
+      ],
+      "sha256": "17344530a9b8350560fb5e7aa64efdef4962a9a493641c154946fbdb02be81b4"
+    },
+    "desktop_upload.png": {
+      "viewport_and_page_pixels": [
+        1440,
+        1114
+      ],
+      "sha256": "6a14476411bdf491bbfb28baf2c5d57fb23824fb66d4823aa19dd94f40b1d44a"
+    },
+    "mobile_prediction.png": {
+      "viewport_and_page_pixels": [
+        390,
+        2156
+      ],
+      "sha256": "92e597a34af5ba6d0a2aa698f5b3654065f1307acd3824b6ed82080308f0de42"
+    },
+    "mobile_research.png": {
+      "viewport_and_page_pixels": [
+        390,
+        2876
+      ],
+      "sha256": "58a72ff660f1a9037b5903d00da9e327369b289406ebf3ce9666b21f1b957f95"
+    },
+    "mobile_upload.png": {
+      "viewport_and_page_pixels": [
+        390,
+        1387
+      ],
+      "sha256": "28bac972fee7594cbc10cdec315616dcd5668449599725ee83856139ae3a248b"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "baseline_training_seed": 1407,
+  "freeze_sha256": "97a206deb9d983df5dd8634da390c47e393aaaf3ed73592b22c626659a84ac79",
+  "settings": {
+    "seed": 1407,
+    "epochs": 10,
+    "batch_size": 16,
+    "patience": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "train_transform": "EXIF RGB, 224 aspect-preserving bilinear fit with centered ImageNet-mean padding, training-only horizontal flips, affine rotations +/-8 degrees with no zoom-in, mild color jitter",
+    "eval_transform": "EXIF RGB, whole-leaf aspect-preserving 224 fit with centered ImageNet-mean padding, RGB ImageNet normalization",
+    "sampler": "Uniform source, then class, then group, then image with replacement. One draw per train row each epoch.",
+    "selection": "BRACOL group-disjoint validation macro-F1, earliest checkpoint wins ties, patience 3.",
+    "downloads_during_notebook": false,
+    "training_automatically_enabled": false,
+    "external_lockbox": false
+  },
+  "calibration_manifest_sha256": "ba05d68422e10d8b9b39f005f7fb3e54f600b630471070ba345e38c7f89c738f",
+  "roles": {
+    "train": 2934,
+    "validation": 219,
+    "bracol_heldout": 219,
+    "peruphyto_heldout": 998
+  }
+}

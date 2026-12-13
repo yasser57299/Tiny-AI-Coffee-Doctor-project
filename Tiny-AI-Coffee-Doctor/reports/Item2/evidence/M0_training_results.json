@@ -1,12 +1,12 @@
 {
-  "status": "PROVISIONAL VALIDATION \u2014 NOT AN INDEPENDENT TEST RESULT",
+  "status": "PROVISIONAL VALIDATION — NOT AN INDEPENDENT TEST RESULT",
   "created_utc": "2026-10-30T23:13:04.031161+00:00",
   "experiment": "M0",
   "architecture": "MobileNetV3-Small",
   "cbam_attention_enabled": false,
   "data_source": "JMuBEN + JMuBEN2 exact-deduplicated provisional split",
-  "source_split_manifest": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/exact_dedup_split/provisional_unique_split_manifest.csv",
-  "shared_clean_train_validation_manifest": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/M0_M1_comparison/shared_clean_train_validation_manifest.csv",
+  "source_split_manifest": "provisional_unique_split_manifest.csv",
+  "shared_clean_train_validation_manifest": "shared_clean_train_validation_manifest.csv",
   "class_names": [
     "Healthy",
     "Miner",
@@ -94,7 +94,7 @@
   "parameter_count": 1522981,
   "state_dict_size_mib": 5.9279375076293945,
   "training_seconds": 156.37859245000027,
-  "checkpoint_path": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/results/M0_M1_comparison/M0_best_state_dict.pt",
+  "checkpoint_path": "M0_best_state_dict.pt",
   "torch_version": "2.11.0+cu130",
   "warnings": [
     "Original-source photograph and augmentation lineage remain unverified.",

@@ -1,0 +1,14 @@
+{
+  "disease": {
+    "onnx": "models/M2_recovery_v15.onnx",
+    "sha256": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62",
+    "classes": [
+      "Healthy",
+      "Miner",
+      "Rust",
+      "Cercospora",
+      "Phoma"
+    ]
+  },
+  "severity_enabled": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "training_runs": 1,
+  "epochs_completed": 10,
+  "selected_epoch": 10,
+  "candidate_checkpoint_sha256": "42d6674395b4c1cb292db13fc25c32e5a7fb0d16672f5800041564c3d9b21bc1",
+  "predictions_verified": 3651,
+  "frozen_manifests_byte_identical": true,
+  "controls_reproduced": true,
+  "application_release_sha256_preserved": true,
+  "notebook_sha256": "930c7b4daac7c603585b04e9a381b6ec0a41a6683f095369ce4bedb8f30f6c32",
+  "evaluation_file_count": 20
+}
