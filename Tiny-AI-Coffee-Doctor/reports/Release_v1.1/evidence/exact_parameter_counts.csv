@@ -1,0 +1,5 @@
+model,learned_parameter_positions,count_basis
+M0,1522981,sum of learned PyTorch tensor elements
+M1,1564551,sum of learned PyTorch tensor elements
+M2,1564551,shares M1 coefficients; excludes QDQ constants
+E4,1564453,sum of learned PyTorch tensor elements

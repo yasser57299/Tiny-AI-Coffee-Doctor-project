@@ -1,0 +1,25 @@
+protocol,cohort,model,n,accuracy_pct,macro_f1_pct,balanced_accuracy_pct,rust_recall_pct,cercospora_recall_pct,source_file
+Historical internal validation,Historical validation,M0,529,97.731569,98.07748307,98.2970178,94.80519481,100.0,phase6-v13/parity_audit_verified/parity_and_historical_validation.json
+Historical internal validation,Historical validation,M1,529,95.84120983,95.8178631,97.01226551,90.25974026,100.0,phase6-v13/parity_audit_verified/parity_and_historical_validation.json
+Historical internal validation,Historical validation,M2,529,95.84120983,95.8178631,97.01226551,90.25974026,100.0,phase6-v13/parity_audit_verified/parity_and_historical_validation.json
+Historical alias-filtered supplement,BRACOL,M0,1102,26.76950998,17.87296754,26.1126916,0.0,24.61538462,phase7-v14/frozen/bracol_supplement_from_saved_predictions.json
+Historical alias-filtered supplement,BRACOL,M1,1102,26.76950998,18.58623696,25.38587778,0.0,18.46153846,phase7-v14/frozen/bracol_supplement_from_saved_predictions.json
+Historical alias-filtered supplement,BRACOL,M2,1102,26.49727768,18.34791816,24.93375342,0.0,16.92307692,phase7-v14/frozen/bracol_supplement_from_saved_predictions.json
+Historical predictions on matched v15 development,BRACOL,M0,219,26.48401826,17.67925781,25.66444122,0.0,23.07692308,phase8-v15/evaluation/metrics.json
+Historical predictions on matched v15 development,BRACOL,M1,219,24.20091324,15.59191919,21.61393324,0.0,7.69230769,phase8-v15/evaluation/metrics.json
+Historical predictions on matched v15 development,BRACOL,M2,219,23.74429224,15.23618312,21.21393324,0.0,7.69230769,phase8-v15/evaluation/metrics.json
+v15 recovery development,BRACOL,M0_recovery,219,90.4109589,80.64217406,80.43163168,94.64285714,23.07692308,phase8-v15/evaluation/metrics.json
+v15 recovery development,BRACOL,M1_recovery,219,89.49771689,81.78863918,81.88544871,96.42857143,38.46153846,phase8-v15/evaluation/metrics.json
+v15 recovery development,BRACOL,M2_recovery,219,89.49771689,81.89936521,81.88544871,96.42857143,38.46153846,phase8-v15/evaluation/metrics.json
+v17 E4 development,BRACOL,M0_recovery,219,90.4109589,80.64217406,80.43163168,94.64285714,23.07692308,phase10-v17/evaluation/metrics.json
+v17 E4 development,BRACOL,E4_recovery,219,89.04109589,78.05637889,78.02478108,96.42857143,15.38461538,phase10-v17/evaluation/metrics.json
+v17 E4 development,BRACOL,M1_recovery,219,89.49771689,81.78863918,81.88544871,96.42857143,38.46153846,phase10-v17/evaluation/metrics.json
+Historical predictions on matched v15 development,PeruPhyto,M0,998,0.4008016,0.79522863,0.4008016,0.80160321,,phase8-v15/evaluation/metrics.json
+Historical predictions on matched v15 development,PeruPhyto,M1,998,0.3006012,0.5988024,0.3006012,0.4008016,,phase8-v15/evaluation/metrics.json
+Historical predictions on matched v15 development,PeruPhyto,M2,998,0.3006012,0.5988024,0.3006012,0.4008016,,phase8-v15/evaluation/metrics.json
+v15 recovery development,PeruPhyto,M0_recovery,998,60.92184369,69.77085395,60.92184369,38.27655311,,phase8-v15/evaluation/metrics.json
+v15 recovery development,PeruPhyto,M1_recovery,998,77.95591182,83.08420505,77.95591182,66.13226453,,phase8-v15/evaluation/metrics.json
+v15 recovery development,PeruPhyto,M2_recovery,998,77.95591182,83.02409462,77.95591182,65.93186373,,phase8-v15/evaluation/metrics.json
+v17 E4 development,PeruPhyto,M0_recovery,998,60.92184369,69.77085395,60.92184369,38.27655311,,phase10-v17/evaluation/metrics.json
+v17 E4 development,PeruPhyto,E4_recovery,998,64.52905812,70.7291113,64.52905812,35.87174349,,phase10-v17/evaluation/metrics.json
+v17 E4 development,PeruPhyto,M1_recovery,998,77.95591182,83.08420505,77.95591182,66.13226453,,phase10-v17/evaluation/metrics.json

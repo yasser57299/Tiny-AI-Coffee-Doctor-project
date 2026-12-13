@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#163b26">
+  <title>Research · Tiny AI Coffee Doctor</title>
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/coffee-doctor-logo.webp" alt="" width="60" height="60">
+        <span>Tiny AI <strong>Coffee Doctor</strong></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="/">Leaf analysis</a><a href="/research.html" aria-current="page">Research</a></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero research-hero">
+      <div class="hero-copy">
+        <p class="kicker">Educational research prototype</p>
+        <h1>Model research</h1>
+        <p class="hero-lead">Matched development comparisons measure how each classifier trades off disease recognition, model size and CPU latency.</p>
+        <a class="hero-link" href="/"><span>Selected model</span> M2 Recovery v15 · Selective INT8</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="logo-mat"><img src="/coffee-doctor-logo.webp" alt="" width="226" height="226"></div>
+      </div>
+    </div>
+
+    <section class="research-section" aria-labelledby="development">
+      <h2 id="development">External development</h2>
+      <p class="section-intro">Macro-F1 compares average class performance. Each bar uses the full 0–100% scale.</p>
+      <div class="research-grid">
+        <article class="panel" data-cohort="BRACOL"><h3>BRACOL</h3><p class="muted">219 development images</p><ul class="chart"><li class="control" data-model="M0"><span>M0</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:80.640%"></span></span><strong>80.64%</strong></li>
+<li class="control" data-model="M1"><span>M1</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:81.790%"></span></span><strong>81.79%</strong></li>
+<li class="selected" data-model="M2"><span>M2</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:81.900%"></span></span><strong>81.90%</strong></li>
+<li class="ablation" data-model="E4"><span>E4</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:78.060%"></span></span><strong>78.06%</strong></li></ul></article>
+<article class="panel" data-cohort="PeruPhyto"><h3>PeruPhyto</h3><p class="muted">998 development images</p><ul class="chart"><li class="control" data-model="M0"><span>M0</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:69.770%"></span></span><strong>69.77%</strong></li>
+<li class="control" data-model="M1"><span>M1</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:83.080%"></span></span><strong>83.08%</strong></li>
+<li class="selected" data-model="M2"><span>M2</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:83.020%"></span></span><strong>83.02%</strong></li>
+<li class="ablation" data-model="E4"><span>E4</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:70.730%"></span></span><strong>70.73%</strong></li></ul></article>
+      </div>
+      <p class="note source-note">Recovery v15 and E4 v17 use identical frozen development images within each source. A separate BRACOL partition was used for checkpoint selection. PeruPhyto was held out from training and model selection, and averages Healthy and Rust. Predictions in the other three labels count as errors.</p>
+    </section>
+
+    <section class="research-section" aria-labelledby="efficiency">
+      <h2 id="efficiency">Size and CPU inference</h2>
+      <div class="research-grid">
+        <article class="panel"><h3>Model size</h3>
+          <p class="muted">ONNX file size in MiB</p>
+          <ul class="chart"><li class="control" data-model="M0"><span>M0</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:89.527%"></span></span><strong>5.82</strong></li>
+<li class="control" data-model="M1"><span>M1</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:92.017%"></span></span><strong>5.98</strong></li>
+<li class="selected" data-model="M2"><span>M2</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:66.052%"></span></span><strong>4.29</strong></li>
+<li class="ablation" data-model="E4"><span>E4</span><span class="track" aria-hidden="true"><span class="bar" style="--bar-size:92.000%"></span></span><strong>5.98</strong></li></ul>
+          <p class="note">M2 quantizes the two linear classifier layers in M1. Its ONNX file is 28.22% smaller than the FP32 parent.</p>
+        </article>
+        <article class="panel"><h3>Matched CPU timing</h3>
+          <p class="muted">Recovery v15 benchmark, milliseconds</p>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="CPU timing table"><table><thead><tr><th scope="col">Model</th><th scope="col">Median</th><th scope="col">p95</th></tr></thead><tbody><tr><th scope="row">M0</th><td>1.937</td><td>2.254</td></tr><tr><th scope="row">M1</th><td>2.048</td><td>2.380</td></tr><tr><th scope="row">M2</th><td>1.973</td><td>2.510</td></tr></tbody></table></div>
+          <p class="note">M2 lowered median latency relative to M1. Its p95 was higher in this session.</p>
+        </article>
+      </div>
+      <details class="panel method">
+        <summary>Benchmark settings and E4 timing</summary>
+        <p>ONNX Runtime 1.22.1 on Intel Core i7-12700F CPU, batch size one, one intra-op and one inter-op thread. Each model ran 288 measured calls using 48 shared tensors across six order-balanced rounds and 20 warm-up calls per model per round. Times cover inference only.</p>
+        <p>The separate v17 ablation session measured M0 at 1.968 ms median and 2.259 ms p95, E4 at 2.062 ms median and 2.389 ms p95, and M1 at 2.120 ms median and 2.525 ms p95.</p>
+      </details>
+    </section>
+
+    <section class="research-section research-grid" aria-label="Interpretation and limitations">
+      <article class="panel narrative">
+        <h2>What E4 tested</h2>
+        <p>E4 keeps channel attention and removes the spatial gate from M1. On PeruPhyto, full CBAM exceeded E4 by <strong>12.36 points</strong> of Macro-F1 (95% paired interval +10.04 to +14.83). The BRACOL difference was +3.73 points, with an interval spanning zero (−0.77 to +8.91).</p>
+        <p>The comparison used one training seed. Spatial-only attention remains unmeasured.</p>
+      </article>
+      <article class="panel narrative">
+        <h2>Known limitations</h2>
+        <p>M2 identified 5 of 13 Cercospora cases in BRACOL and 329 of 499 Rust cases in PeruPhyto. Plant-level grouping was incomplete and independent field performance remains unmeasured.</p>
+        <p>Prediction scores can be high on wrong results. The optional Rust severity model uses four experimental research categories.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Tiny AI Coffee Doctor</span><span>Educational research prototype</span></footer>
+</body>
+</html>

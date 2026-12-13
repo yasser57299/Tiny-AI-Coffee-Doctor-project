@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#163b26">
+  <title>Leaf analysis · Tiny AI Coffee Doctor</title>
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <img src="/coffee-doctor-logo.webp" alt="" width="60" height="60">
+        <span>Tiny AI <strong>Coffee Doctor</strong></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current="page">Leaf analysis</a>
+        <a href="/research.html">Research <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="kicker">Educational research prototype</p>
+        <h1>Coffee leaf analysis</h1>
+        <p class="hero-lead">Upload a single coffee leaf photo to compare five conditions with a compact, local AI model.</p>
+        <a class="hero-link" href="/research.html">M2 Recovery v15 <span>Selective INT8</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="logo-mat"><img src="/coffee-doctor-logo.webp" alt="" width="226" height="226"></div>
+      </div>
+    </div>
+    <noscript><p class="notice">Enable JavaScript to choose a photo and run the classifier.</p></noscript>
+    <div class="layout">
+      <section class="panel upload-panel" aria-labelledby="upload-title">
+        <h2 id="upload-title">Leaf photograph</h2>
+        <p class="muted intro">Use one whole coffee leaf in focus, with a clear view of the surface.</p>
+        <input id="file" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+        <div id="drop" class="drop">
+          <div id="empty">
+            <span class="photo-icon" aria-hidden="true"></span>
+            <p class="drop-title">Drop your leaf photo here</p>
+            <button id="choose" class="button primary" type="button">Choose a photo</button>
+            <p class="hint">JPEG, PNG or WebP · Up to 16 MiB</p>
+          </div>
+          <figure id="preview" hidden>
+            <img id="photo" alt="Selected coffee leaf photograph">
+            <figcaption id="filename"></figcaption>
+          </figure>
+        </div>
+        <div class="row actions" id="actions" hidden>
+          <button class="button primary" id="analyze" type="button">Analyze leaf</button>
+          <button class="button secondary" id="another" type="button">Choose another photo</button>
+          <button class="button plain" id="reset" type="button">Reset</button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+        <p class="error" id="error" role="alert"></p>
+      </section>
+      <aside class="panel guide" aria-labelledby="guide-title">
+        <h2 id="guide-title">Reading a result</h2>
+        <p>Each score shows how strongly the model favors a label for this image. A high score can still accompany a wrong prediction.</p>
+        <ul class="class-list" aria-label="Classifier labels">
+          <li>Healthy</li><li>Miner</li><li>Rust</li><li>Cercospora</li><li>Phoma</li>
+        </ul>
+        <dl class="model-facts">
+          <div><dt>Selected model</dt><dd>M2 Recovery v15</dd></div>
+          <div><dt>ONNX size</dt><dd>4.29 MiB</dd></div>
+          <div><dt>Image processing</dt><dd>Local CPU</dd></div>
+        </dl>
+        <a class="text-link" href="/research.html">Explore the research <span aria-hidden="true">↗</span></a>
+      </aside>
+      <section class="panel results" id="results" aria-labelledby="result-title" hidden>
+        <h2 id="result-title" tabindex="-1">Analysis result</h2>
+        <p id="result-scope" class="muted intro">Use this result for coffee leaves only. Photos of other subjects also receive one of the five labels.</p>
+        <div class="result-layout">
+          <div class="prediction-card">
+            <p class="kicker">Predicted label</p>
+            <p class="prediction" id="top-label"></p>
+            <p class="score-line"><strong id="top-score"></strong> prediction score</p>
+            <p id="description"></p>
+          </div>
+          <div class="result-scores"><h3>Class scores</h3><ul class="scores" id="scores"></ul></div>
+        </div>
+        <div class="severity" id="severity" hidden>
+          <h3>Experimental rust severity</h3>
+          <p>Explore one of four research categories. This estimate has limited validation for agricultural use.</p>
+          <button class="button secondary" id="estimate" type="button">Estimate rust severity</button>
+          <p class="status" id="severity-status" role="status"></p>
+          <p class="error" id="severity-error" role="alert"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer"><span>Tiny AI Coffee Doctor</span><span>Educational research prototype</span></footer>
+</body>
+</html>

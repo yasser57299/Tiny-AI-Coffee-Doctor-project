@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "estimator": "frozen ONNX, CPU",
+  "cohorts": {
+    "BRACOL": {
+      "models": {
+        "M0_recovery": {
+          "same_top1": 219,
+          "accuracy": 0.9041095890410958,
+          "macro_f1": 0.806421740580965,
+          "balanced_accuracy": 0.8043163167623224,
+          "support": 219,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "M1_recovery": {
+          "same_top1": 219,
+          "accuracy": 0.8949771689497716,
+          "macro_f1": 0.8178863918415586,
+          "balanced_accuracy": 0.8188544871427249,
+          "support": 219,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "M2_recovery": {
+          "same_top1": 219,
+          "accuracy": 0.8949771689497716,
+          "macro_f1": 0.8189936520714509,
+          "balanced_accuracy": 0.8188544871427249,
+          "support": 219,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "E4_recovery": {
+          "same_top1": 219,
+          "accuracy": 0.8904109589041096,
+          "macro_f1": 0.7805637888765184,
+          "balanced_accuracy": 0.7802478108001993,
+          "support": 219,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        }
+      },
+      "paired_bootstrap_matches": [
+        "v15",
+        "v17"
+      ]
+    },
+    "PeruPhyto": {
+      "models": {
+        "M0_recovery": {
+          "same_top1": 998,
+          "accuracy": 0.6092184368737475,
+          "macro_f1": 0.6977085395443356,
+          "balanced_accuracy": 0.6092184368737474,
+          "support": 998,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "M1_recovery": {
+          "same_top1": 998,
+          "accuracy": 0.779559118236473,
+          "macro_f1": 0.8308420505007339,
+          "balanced_accuracy": 0.779559118236473,
+          "support": 998,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "M2_recovery": {
+          "same_top1": 998,
+          "accuracy": 0.779559118236473,
+          "macro_f1": 0.8302409462379567,
+          "balanced_accuracy": 0.779559118236473,
+          "support": 998,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        },
+        "E4_recovery": {
+          "same_top1": 998,
+          "accuracy": 0.6452905811623246,
+          "macro_f1": 0.70729111304206,
+          "balanced_accuracy": 0.6452905811623246,
+          "support": 998,
+          "max_logit_difference": 0.0,
+          "max_score_difference": 0.0
+        }
+      },
+      "paired_bootstrap_matches": [
+        "v15",
+        "v17"
+      ]
+    }
+  }
+}

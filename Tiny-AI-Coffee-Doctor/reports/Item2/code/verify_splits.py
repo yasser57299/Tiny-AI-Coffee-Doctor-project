@@ -1,16 +1,45 @@
-"""Verify and reconstruct the historical effective split from saved manifests; never re-split."""
-from pathlib import Path
-import pandas as pd
+"""Verify the authorized historical train/validation-only CSV without using reserved rows."""
+
+import argparse
+from collections import Counter, defaultdict
+import csv
 import json
-base=Path(__file__).resolve().parents[1]/'evidence'
-a=pd.read_csv(base/'provisional_unique_split_manifest.csv')
-b=pd.read_csv(base/'shared_clean_train_validation_manifest.csv')
-assert set(b.split)=={'train','validation'}
-assert set(b.relative_path)<=set(a.relative_path)
-c=pd.concat([b,a[a.split=='test']],ignore_index=True)
-assert c.split.value_counts().to_dict()=={'train':2607,'test':558,'validation':529}
-assert not c.relative_path.duplicated().any()
-for k in ['file_sha256','pixel_sha256','group_id']:
-    assert not (c.groupby(k).split.nunique()>1).any(),k
-print(pd.crosstab(c.label,c.split))
-print('Manifest-level checks passed. Original-photo independence is not established.')
+from pathlib import Path
+
+
+def verify(path):
+    expected = {"train": 2607, "validation": 529}
+    counts = Counter()
+    identities = {key: defaultdict(set) for key in ("file_sha256", "pixel_sha256", "group_id")}
+    paths = set()
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        required = {"split", "relative_path", *identities}
+        if not required <= set(reader.fieldnames or []):
+            raise ValueError("Expected the private, train/validation-only historical CSV schema.")
+        for row in reader:
+            role = row["split"]
+            if role not in expected:
+                raise ValueError("Only the dedicated train/validation CSV is accepted.")
+            if not row["relative_path"] or row["relative_path"] in paths:
+                raise ValueError("An image path is missing or repeated.")
+            paths.add(row["relative_path"])
+            counts[role] += 1
+            for field, groups in identities.items():
+                key = row[field]
+                if not key:
+                    raise ValueError(f"Missing split identity field: {field}.")
+                groups[key].add(role)
+    if counts != expected:
+        raise ValueError("Train or validation count differs for this historical snapshot.")
+    for field, groups in identities.items():
+        if any(len(roles) != 1 for roles in groups.values()):
+            raise ValueError(f"Train and validation share {field}.")
+    return {"status": "PASS", "split_counts": dict(counts), "scope": "train and validation only"}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--train-validation-csv", type=Path, required=True)
+    args = parser.parse_args()
+    print(json.dumps(verify(args.train_validation_csv), indent=2))

@@ -1,0 +1,22 @@
+{
+  "Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/M0_recovery_v15.onnx": {
+    "sha256": "6199e81bc5b9271eda953f5a07ea9d127f9db3960f268ffedc9649356b3d23f7",
+    "bytes": 6101913
+  },
+  "Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/M1_recovery_v15.onnx": {
+    "sha256": "c1d1107cb98d8c1ec3a3f239237238f32a9c60877824f112f209c4706809b462",
+    "bytes": 6271660
+  },
+  "Tiny-AI-Coffee-Doctor/reports/Release_v1.1/models/E4_recovery_v17.onnx": {
+    "sha256": "c7d1c74ce36b585f298617c41e11bf62ff763dde4e97890e8f7b071b63237e86",
+    "bytes": 6270497
+  },
+  "Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/M2_recovery_v15.onnx": {
+    "sha256": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62",
+    "bytes": 4501942
+  },
+  "Tiny-AI-Coffee-Doctor/app/portable_demo_v17/models/severity.onnx": {
+    "sha256": "c583f25a714e3f585b11350ab2b0dc9df0af9d83f5d091ad748f0a3dd4aa8750",
+    "bytes": 6097447
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "PROVISIONAL \u2014 ORIGINAL-PHOTOGRAPH LINEAGE NOT VERIFIED",
+  "status": "PROVISIONAL — ORIGINAL-PHOTOGRAPH LINEAGE NOT VERIFIED",
   "seed": 42,
   "dataset": "JMuBEN + JMuBEN2",
-  "zip_path": "/content/drive/MyDrive/universityyyyyy/UNI_semester7/Deep Learning/project/datasets.zip",
+  "zip_path": "datasets.zip",
   "audited_readable_files": 58549,
   "unique_file_sha256_values": 3756,
   "unique_pixel_image_representatives": 3756,
