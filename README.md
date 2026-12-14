@@ -1,8 +1,13 @@
 # Tiny AI Coffee Doctor
 
-A CS4085 educational research prototype for five-label coffee leaf classification: Healthy, Miner, Rust, Cercospora, and Phoma. The branded v17.3 app runs locally with ONNX Runtime and uses **M2 Recovery v15**, the selective INT8 QDQ derivative of MobileNetV3-Small with CBAM. QDQ targets the two classifier linear layers. The packaged graph is 4.29 MiB.
+A CS4085 educational research prototype for five-label coffee leaf classification: Healthy, Miner, Rust, Cercospora, and Phoma. The branded v17.4 app runs locally with ONNX Runtime and uses **M2 Recovery v15**, the selective INT8 QDQ derivative of MobileNetV3-Small with CBAM. QDQ targets the two classifier linear layers. The packaged graph is 4.29 MiB.
 
-![Branded v17 upload view](Tiny-AI-Coffee-Doctor/reports/Release_v1.1/screenshots/desktop_upload.png)
+![Historical v17 upload view](Tiny-AI-Coffee-Doctor/reports/Release_v1.1/screenshots/desktop_upload.png)
+
+## Final research and software update
+Use one sharp coffee leaf only. The software cannot confirm the plant species. Even a Healthy result can miss disease. Do not make treatment decisions from these scores. The new version adds guidance and bounded waiting. It preserves M2 and can still return busy responses or encounter timeouts.
+
+[Three-seed results and transfer limitations](Tiny-AI-Coffee-Doctor/reports/Phase27/RESULTS.md) · [QA](Tiny-AI-Coffee-Doctor/reports/Phase27/FINAL_APPLICATION_QA.md) · [Release notes](Tiny-AI-Coffee-Doctor/reports/Phase27/FINAL_RELEASE_NOTES.md) · [Sources](Tiny-AI-Coffee-Doctor/reports/Phase27/REFERENCES.md)
 
 ## Run the educational demo
 
@@ -29,7 +34,7 @@ Open http://127.0.0.1:8765/ and upload one coffee leaf photograph. The app direc
 
 RSS summarizes eight isolated CPU processes per model. [Protocol and raw data](Tiny-AI-Coffee-Doctor/reports/Release_v1.1/MEMORY_BENCHMARK.md)
 
-## Verified development results
+## Single-seed development results (1407)
 
 | Model | BRACOL Macro-F1 (219) | PeruPhyto Macro-F1 (998) |
 |---|---:|---:|

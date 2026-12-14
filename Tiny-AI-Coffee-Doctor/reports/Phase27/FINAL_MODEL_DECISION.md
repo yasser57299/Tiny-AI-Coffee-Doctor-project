@@ -1,0 +1,4 @@
+# Final decision
+Freeze v17.4 for local educational use with the unchanged M2 Recovery v15 selective INT8 graph (seed 1407). Preserve v17.3 and release v1.5 as fallback and historical research baseline. The change improves burst handling and explains unsupported images without modifying classification. No species filter passed. Do not claim reliable field performance.
+
+Phase 22 augmentation improved a small diagnostic collection but remained weak. Phase 23 multi-domain continuation lost Phoma recall and BRACOL retention. Phase 25 two-view averaging improved its selection metric against whole-image inference. Phase 26 failed the predeclared field, macro-F1, confidence, size and CPU gates. Only three rare-class singletons were available. The observed gain in correct Rust predictions did not justify replacement. No additional training or model selection followed.

@@ -1,4 +1,6 @@
-# Tiny AI Coffee Doctor v17.3
+# Tiny AI Coffee Doctor v17.4
+
+Use one sharp, well-lit coffee leaf only. No automatic species check is performed. Healthy does not exclude disease. Any prior verification notes describe the historical release. This update adds stronger guidance and a six-place, 1.5-second admission wait while keeping two active inference slots.
 
 This branded local educational research prototype classifies photographs of coffee leaves into Healthy, Miner, Rust, Cercospora and Phoma. Upload a single coffee leaf photograph. The result shows prediction scores and a short description. Even high scores can accompany errors. Images are processed in the local application.
 
