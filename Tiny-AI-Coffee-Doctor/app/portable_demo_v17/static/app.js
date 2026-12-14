@@ -1,7 +1,7 @@
 "use strict";
 
 const descriptions = new Map([
-  ["Healthy", "The model favors the healthy-leaf class. Symptoms can be subtle or outside the photographed area."],
+  ["Healthy", "A Healthy prediction does not rule out disease. Symptoms can be subtle or outside the photographed area."],
   ["Miner", "The model favors leaf miner damage. Larvae feed inside the leaf, leaving irregular brown patches."],
   ["Rust", "The model favors coffee leaf rust. Leaves can show yellow spots above and orange powdery patches underneath."],
   ["Cercospora", "The model favors Cercospora leaf spot. Round brown lesions can have pale centers and darker rims."],
@@ -67,7 +67,7 @@ async function selectFile(files) {
     get("empty").hidden = true;
     get("preview").hidden = false;
     get("actions").hidden = false;
-    get("status").textContent = "Photo ready for analysis.";
+    get("status").textContent = "Check that the photo shows one coffee leaf before analysis.";
     get("analyze").focus();
   } catch (error) {
     if (selectedVersion !== version) return;

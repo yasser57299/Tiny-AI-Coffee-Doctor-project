@@ -90,7 +90,22 @@ def decode(raw):
         raise ValueError("Could not read this image. Choose an intact JPEG, PNG or WebP file.") from exc
 
 
+# Hold at most six waiting requests without buffering their images.
+WAITERS = threading.BoundedSemaphore(6)
+
+def acquire_slot():
+    if SLOTS.acquire(blocking=False):
+        return True
+    if not WAITERS.acquire(blocking=False):
+        return False
+    try:
+        return SLOTS.acquire(timeout=1.5)
+    finally:
+        WAITERS.release()
+
+
 class Handler(BaseHTTPRequestHandler):
+    timeout = 8
     def reply(self, status, body, content_type="application/json"):
         if content_type == "application/json":
             body = json.dumps(body, allow_nan=False).encode()
@@ -139,8 +154,9 @@ class Handler(BaseHTTPRequestHandler):
         if length <= 0:
             return self.reply(400, {"error":"Choose a coffee leaf image first."})
         self.connection.settimeout(8)
-        if not SLOTS.acquire(blocking=False):
+        if not acquire_slot():
             return self.reply_busy(length)
+        image = None
         try:
             try:
                 raw = self.rfile.read(length)
@@ -153,6 +169,7 @@ class Handler(BaseHTTPRequestHandler):
                 return
             except ValueError as exc:
                 return self.reply(400, {"error":str(exc)})
+            del raw
             result = self.server.network.predict(image)
             if self.path == "/api/severity":
                 if not result["severity_available"]:
@@ -160,11 +177,15 @@ class Handler(BaseHTTPRequestHandler):
                 import severity
                 result = severity.predict(image)
             self.reply(200, result)
+        except (ConnectionError, TimeoutError):
+            return
         except Exception:
             logging.exception("Analysis failed")
             self.reply(500, {"error":"Analysis could not finish. Check the local model files and try again."})
         finally:
             SLOTS.release()
+            if image is not None:
+                image.close()
 
 
 class LocalServer(ThreadingHTTPServer):
