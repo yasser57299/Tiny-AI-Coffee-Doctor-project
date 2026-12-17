@@ -1,0 +1,5 @@
+model,backbone,channel,spatial,classifier,parameters
+M0,MobileNetV3-Small,0,0,FP32,1522981
+M1,MobileNetV3-Small,1,1,FP32,1564551
+M2,MobileNetV3-Small,1,1,Selective INT8 QDQ on two linear layers,1564551
+E4,MobileNetV3-Small,1,0,FP32,1564453
