@@ -1,0 +1,87 @@
+{
+  "new_seeds": [
+    1408,
+    1409
+  ],
+  "historical_matched_seed": 1407,
+  "freeze_sha256": "97a206deb9d983df5dd8634da390c47e393aaaf3ed73592b22c626659a84ac79",
+  "hyperparameters_as_archived": {
+    "seed": 1407,
+    "epochs": 10,
+    "batch_size": 16,
+    "patience": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "train_transform": "EXIF RGB, 224 aspect-preserving bilinear fit with centered ImageNet-mean padding, training-only horizontal flips, affine rotations +/-8 degrees with no zoom-in, mild color jitter",
+    "eval_transform": "EXIF RGB, whole-leaf aspect-preserving 224 fit with centered ImageNet-mean padding, RGB ImageNet normalization",
+    "sampler": "Uniform source, then class, then group, then image with replacement. One draw per train row each epoch.",
+    "selection": "BRACOL group-disjoint validation macro-F1, earliest checkpoint wins ties, patience 3.",
+    "downloads_during_notebook": false,
+    "training_automatically_enabled": false,
+    "external_lockbox": false
+  },
+  "seed_override": "Runtime RNG, sampler, classification head and attention initialization.",
+  "roles": {
+    "train": {
+      "n": 2934,
+      "classes": {
+        "Cercospora": 267,
+        "Healthy": 181,
+        "Miner": 1111,
+        "Phoma": 626,
+        "Rust": 749
+      },
+      "sources": {
+        "JMuBEN": 2283,
+        "BRACOL": 651
+      },
+      "groups": 1314,
+      "manifest_sha256": "b32bc2eb51977261c0704668472ef5f926a0f95c05147fc1d1db0f6a06d2b595"
+    },
+    "validation": {
+      "n": 219,
+      "classes": {
+        "Healthy": 47,
+        "Miner": 50,
+        "Cercospora": 13,
+        "Rust": 56,
+        "Phoma": 53
+      },
+      "sources": {
+        "BRACOL": 219
+      },
+      "groups": 219,
+      "manifest_sha256": "5bb9e6c3a3abc7e54622c3a05261a2754f7d4041b1797230b9652159666dd70c"
+    },
+    "bracol_heldout": {
+      "n": 219,
+      "classes": {
+        "Healthy": 47,
+        "Miner": 50,
+        "Cercospora": 13,
+        "Rust": 56,
+        "Phoma": 53
+      },
+      "sources": {
+        "BRACOL": 219
+      },
+      "groups": 219,
+      "manifest_sha256": "0e414a29d3a5fc3d0f6e26859b7fc795fc2141ed1c1c4e7bfa6781b74929afcc"
+    },
+    "peruphyto_heldout": {
+      "n": 998,
+      "classes": {
+        "Rust": 499,
+        "Healthy": 499
+      },
+      "sources": {
+        "PeruPhyto": 998
+      },
+      "groups": 998,
+      "manifest_sha256": "563f50ccca87d619bb31472caf11ebfddb78e755e70eaf162857ad60384bcfba"
+    }
+  },
+  "device": "NVIDIA GeForce RTX 3060 Ti",
+  "calibration_manifest_sha256": "ba05d68422e10d8b9b39f005f7fb3e54f600b630471070ba345e38c7f89c738f",
+  "locked_test_samples_opened": false
+}

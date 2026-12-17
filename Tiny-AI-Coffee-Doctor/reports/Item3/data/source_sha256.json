@@ -1,0 +1,9 @@
+{
+  "three_seed_development_results.csv": "481c5e0c40a1666b72c3bddbfc34f15775405fb108b7bcf38b9415ae05b29937",
+  "memory_benchmark_configuration.json": "5d223614dc8adb1a9864081a051512f7c6e465507653d8940c2d5e03e6930790",
+  "memory_benchmark_latency_calls.csv": "5d9aae04fa5e67fdd07f567103b7f9be4870ac8ff801d298adee8a9c219f38af",
+  "memory_benchmark_runs.csv": "84395433edc4982fd97eeed906936056bc0f832e6e6d04e18780562fcdfdbbcd",
+  "efficiency.csv": "6c060e4beed76faa18d1eb8cc208e523fdb9920552115f1c92ea6d051ee0c5dc",
+  "training_curves.csv": "71a077927f38fc73c6e510291753aacd3687fd520246751f975f002971a9ff74",
+  "confusion_original.json": "a218e0142b0756f20a5fb26640db8bb54f051816a92e8f9b26f844f2cc4fdb10"
+}
