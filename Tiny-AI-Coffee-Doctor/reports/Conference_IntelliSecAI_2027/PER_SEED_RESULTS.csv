@@ -1,0 +1,39 @@
+dataset,model,seed,split,n,accuracy,macro_f1,unsupported_prediction_count,reference_classes,provenance
+BRACOL,MobileNetV3-Small FP32,1407,development,219,0.9041095890410958,0.806421740580965,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,219,0.8949771689497716,0.8178863918415586,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,219,0.8949771689497716,0.8189936520714509,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,219,0.8904109589041096,0.7805637888765184,0,5,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small FP32,1407,development,998,0.6092184368737475,0.6977085395443356,315,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,998,0.779559118236473,0.8308420505007339,134,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,998,0.779559118236473,0.8302409462379567,133,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,998,0.6452905811623246,0.70729111304206,269,2,verified Item 3 archive
+BRACOL,MobileNetV3-Small FP32,1408,development,219,0.8767123287671232,0.8223840133991741,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,219,0.8767123287671232,0.800304995239884,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,219,0.8767123287671232,0.7914836298175176,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,219,0.8904109589041096,0.8229247910179215,0,5,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small FP32,1408,development,998,0.7925851703406813,0.8019425087108014,48,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,998,0.8136272545090181,0.8151644307140746,22,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,998,0.8136272545090181,0.8151644307140746,22,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,998,0.7885771543086172,0.793387639215891,41,2,verified Item 3 archive
+BRACOL,MobileNetV3-Small FP32,1409,development,219,0.8995433789954338,0.8137389947100315,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,219,0.8904109589041096,0.8139844925734476,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,219,0.8904109589041096,0.8137716155044883,0,5,verified Item 3 archive
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,219,0.91324200913242,0.8265447828496073,0,5,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small FP32,1409,development,998,0.5450901803607214,0.5823344014115688,367,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,998,0.40380761523046094,0.48731980018091287,556,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,998,0.4088176352705411,0.49197838145356276,553,2,verified Item 3 archive
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,998,0.5140280561122245,0.5659466481898493,417,2,verified Item 3 archive
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,219,0.9041095890410958,0.806421740580965,0,5,new controlled baseline
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,998,0.6122244488977956,0.7008766507935126,311,2,new controlled baseline
+BRACOL,MobileNetV2 FP32,1407,development,219,0.91324200913242,0.8595863399137735,0,5,new controlled baseline
+PeruPhyto,MobileNetV2 FP32,1407,development,998,0.4188376753507014,0.5127004975452647,566,2,new controlled baseline
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,219,0.8767123287671232,0.8223840133991741,0,5,new controlled baseline
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,998,0.7895791583166333,0.797794261855679,47,2,new controlled baseline
+BRACOL,MobileNetV2 FP32,1408,development,219,0.9497716894977168,0.92286551103505,0,5,new controlled baseline
+PeruPhyto,MobileNetV2 FP32,1408,development,998,0.9488977955911824,0.9553492790970772,14,2,new controlled baseline
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,219,0.8995433789954338,0.8143451910519501,0,5,new controlled baseline
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,998,0.5501002004008017,0.5887235209221122,362,2,new controlled baseline
+BRACOL,MobileNetV2 FP32,1409,development,219,0.91324200913242,0.855965346939443,0,5,new controlled baseline
+PeruPhyto,MobileNetV2 FP32,1409,development,998,0.7985971943887775,0.8471724852929288,144,2,new controlled baseline
+BRACOL,Training-only majority,deterministic,development,219,0.228310502283105,0.07434944237918215,0,5,new controlled baseline
+PeruPhyto,Training-only majority,deterministic,development,998,0.0,0.0,998,2,new controlled baseline

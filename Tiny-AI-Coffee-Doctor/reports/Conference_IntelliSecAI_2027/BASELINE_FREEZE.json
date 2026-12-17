@@ -1,0 +1,157 @@
+{
+  "created": "2026-12-17T23:40:59+0300",
+  "script_sha256": "fc13f5ee8af74553f91c6df36a0ad3276ca1d7f7d19ab99a20b6ba95bf04425d",
+  "reserved_access": false,
+  "seed_list": [
+    1407,
+    1408,
+    1409
+  ],
+  "original_models": {
+    "1407": {
+      "M0": {
+        "sha256": "6199e81bc5b9271eda953f5a07ea9d127f9db3960f268ffedc9649356b3d23f7",
+        "bytes": 6101913
+      },
+      "M1": {
+        "sha256": "c1d1107cb98d8c1ec3a3f239237238f32a9c60877824f112f209c4706809b462",
+        "bytes": 6271660
+      },
+      "M2": {
+        "sha256": "70297467ffa180973cdebc80089048776e6534a5cf704bf2e9ea477fbe99ab62",
+        "bytes": 4501942
+      },
+      "E4": {
+        "sha256": "c7d1c74ce36b585f298617c41e11bf62ff763dde4e97890e8f7b071b63237e86",
+        "bytes": 6270497
+      }
+    },
+    "1408": {
+      "M0": {
+        "sha256": "5b2af829d8b0438014dab04373c9ce913a361a6613dfbd0666119c041bcba2ac",
+        "bytes": 6101936
+      },
+      "M1": {
+        "sha256": "7a298b33f20300126bf91c264f8fc7181ea25a3e4593836b3537fcbd114d70a3",
+        "bytes": 6271683
+      },
+      "M2": {
+        "sha256": "e69f8d09b6c8dadd93dda5ddb2a27edbca4033a0d9b81bb87fe63441d13ce655",
+        "bytes": 4501964
+      },
+      "E4": {
+        "sha256": "4231aeac748d6a25b1fc5ed60647efe95ed0dd4450e12d7b7761b6656359c6fd",
+        "bytes": 6270520
+      }
+    },
+    "1409": {
+      "M0": {
+        "sha256": "b8fb6093ffd6ddcbcd4fde0a10c04d4c0fcd4198e324e61c77cc197f7b47dc79",
+        "bytes": 6101936
+      },
+      "M1": {
+        "sha256": "81cea0e1a48618773e37cc9dd75a7739a943fc8154571168ac4779c9c0107360",
+        "bytes": 6271683
+      },
+      "M2": {
+        "sha256": "3e7b3d1565a93fa9070b29843e5738349b1bcef00757869ba533510756009785",
+        "bytes": 4501965
+      },
+      "E4": {
+        "sha256": "ce362bb4dac621e5b259c960ab7aac4eba00f5df7d0997fc8c08d67e7363bf5f",
+        "bytes": 6270520
+      }
+    }
+  },
+  "training_config": {
+    "seed": 1407,
+    "epochs": 10,
+    "batch_size": 16,
+    "patience": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.0001,
+    "train_transform": "EXIF RGB, 224 aspect-preserving bilinear fit with centered ImageNet-mean padding, training-only horizontal flips, affine rotations +/-8 degrees with no zoom-in, mild color jitter",
+    "eval_transform": "EXIF RGB, whole-leaf aspect-preserving 224 fit with centered ImageNet-mean padding, RGB ImageNet normalization",
+    "sampler": "Uniform source, then class, then group, then image with replacement. One draw per train row each epoch.",
+    "selection": "BRACOL group-disjoint validation macro-F1, earliest checkpoint wins ties, patience 3.",
+    "downloads_during_notebook": false,
+    "training_automatically_enabled": false,
+    "external_lockbox": false
+  },
+  "roles": {
+    "train": {
+      "file": "train.csv",
+      "sha256": "b32bc2eb51977261c0704668472ef5f926a0f95c05147fc1d1db0f6a06d2b595",
+      "counts": {
+        "Cercospora": 267,
+        "Healthy": 181,
+        "Miner": 1111,
+        "Phoma": 626,
+        "Rust": 749
+      },
+      "sources": {
+        "JMuBEN": 2283,
+        "BRACOL": 651
+      },
+      "groups": 1314
+    },
+    "validation": {
+      "file": "validation.csv",
+      "sha256": "5bb9e6c3a3abc7e54622c3a05261a2754f7d4041b1797230b9652159666dd70c",
+      "counts": {
+        "Healthy": 47,
+        "Miner": 50,
+        "Cercospora": 13,
+        "Rust": 56,
+        "Phoma": 53
+      },
+      "sources": {
+        "BRACOL": 219
+      },
+      "groups": 219
+    },
+    "bracol_heldout": {
+      "file": "bracol_heldout.csv",
+      "sha256": "0e414a29d3a5fc3d0f6e26859b7fc795fc2141ed1c1c4e7bfa6781b74929afcc",
+      "counts": {
+        "Healthy": 47,
+        "Miner": 50,
+        "Cercospora": 13,
+        "Rust": 56,
+        "Phoma": 53
+      },
+      "sources": {
+        "BRACOL": 219
+      },
+      "groups": 219
+    },
+    "peruphyto_heldout": {
+      "file": "peruphyto_heldout.csv",
+      "sha256": "563f50ccca87d619bb31472caf11ebfddb78e755e70eaf162857ad60384bcfba",
+      "counts": {
+        "Rust": 499,
+        "Healthy": 499
+      },
+      "sources": {
+        "PeruPhyto": 998
+      },
+      "groups": 998
+    }
+  },
+  "majority": "Miner",
+  "training_counts": {
+    "Cercospora": 267,
+    "Healthy": 181,
+    "Miner": 1111,
+    "Phoma": 626,
+    "Rust": 749
+  },
+  "calibration_hash": "ba05d68422e10d8b9b39f005f7fb3e54f600b630471070ba345e38c7f89c738f",
+  "quantization": "Same two Gemm nodes, UINT8 activations, INT8 weights, MinMax, static per-tensor QDQ, same calibration 200",
+  "mobile_v2_pretrained_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "mobile_v2": "Torchvision MobileNetV2 ImageNet V1, five-output linear head, all layers trainable, matched seeded training and validation selection",
+  "torch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "onnxruntime": "1.22.1",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti"
+}

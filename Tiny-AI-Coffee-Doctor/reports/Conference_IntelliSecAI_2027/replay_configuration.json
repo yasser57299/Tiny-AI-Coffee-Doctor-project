@@ -1,0 +1,21 @@
+{
+  "benchmark_worker_sha256": "0443524a609a44a75eadaf8f4bfae541a36b9053196b522a9170451904bf12f8",
+  "versions": "3.12.14 2.2.6 1.22.1",
+  "shared_input_sha256": "4c5d150946577e38994c9babab400b8a506560313e9971b1d7116378ceb892b9",
+  "pinned_cpu": 0,
+  "threads": 1,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "warmup": 50,
+  "timed_per_worker": 200,
+  "replicates": 8,
+  "shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "ops": "2 x logical Conv/Gemm MACs, excludes other operators",
+  "started_on_host": "2026-12-17T23:49:34+0300"
+}
