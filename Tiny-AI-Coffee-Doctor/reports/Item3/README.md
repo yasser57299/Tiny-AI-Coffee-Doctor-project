@@ -15,3 +15,7 @@ MACs count convolution and linear arithmetic alone. The original model export sc
 References: [BRACOL v1](https://data.mendeley.com/datasets/yy2k5y8mxg/1), [JMuBEN publication](https://pubmed.ncbi.nlm.nih.gov/34095388/), [PeruPhyto v2](https://data.mendeley.com/datasets/mfpxg4y65r/2), [MobileNetV3](https://arxiv.org/abs/1905.02244), [CBAM](https://www.ecva.net/papers/eccv_2018/papers_ECCV/html/Sanghyun_Woo_Convolutional_Block_Attention_ECCV_2018_paper.php) and [ONNX Runtime QDQ](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html).
 
 The technical evidence is public. The course packet and student identifiers are retained in the private submission folder. AI assistance covered programmatic verification and visualization, assembly, and separate constructive review. Student-authored Results and final declarations are pending.
+
+## Later verification
+
+The [Item 4 evidence verifier](../Item4/REPRODUCIBILITY.md) checks the archived Item 3 CPU figures and the expanded development metrics from aggregate inputs. The [conference evidence supplement](../Conference_IntelliSecAI_2027/README.md) contains the subsequent baselines and controlled CPU replay and does not replace the Item 3 historical comparisons.

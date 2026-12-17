@@ -1,4 +1,4 @@
-# Proposed research evidence supplement
+# Research evidence supplement
 
 This directory compares lightweight coffee-leaf classifiers on frozen development cohorts. It adds the no-attention selective INT8 QDQ baseline, a deterministic training-majority control and MobileNetV2 trained with matched data and seeds.
 
@@ -16,4 +16,6 @@ BRACOL has 219 development examples with five supported reference classes. PeruP
 
 Publisher BRACOL identity metadata revealed earlier development exposure. The supervisor has yet to designate the exact reserved classification split. This revision scores only permitted development roles.
 
-The replay configuration, efficiency table and raw timings describe the CPU repeat. The same synthetic tensor, eight isolated workers per graph, 50 warmups and 200 timed calls per worker were used. Seed 1407 is the efficiency reference. Use the existing reports/Release_v1.1/benchmark_memory.py worker and verify authorized local graph hashes against FROZEN_MODEL_HASHES.csv. Macro-F1 SD is across seeds. The operation proxy is twice logical convolution/linear MACs. The generic final evaluation runner requires a separately approved test manifest and protocol seal. The university and conference manuscripts are maintained outside this proposed repository directory.
+The replay configuration, efficiency table and raw timings describe the CPU repeat. The same synthetic tensor, eight isolated workers per graph, 50 warmups and 200 timed calls per worker were used. Seed 1407 is the efficiency reference. Use this directory's [benchmark worker](benchmark_memory.py) and verify authorized local graph hashes against FROZEN_MODEL_HASHES.csv. Macro-F1 SD is across seeds. The operation proxy is twice logical convolution/linear MACs. The generic final evaluation runner requires a separately approved test manifest and protocol seal. The university and conference manuscripts are maintained outside the public repository.
+
+Recompute the released metric and CPU tables with the [standard-library evidence verifier](../Item4/REPRODUCIBILITY.md), which uses only aggregate counts and stored worker logs. Treat the original benchmark and controlled replay as separate sessions.
