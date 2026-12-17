@@ -9,6 +9,8 @@ Use one sharp coffee leaf only. The software cannot confirm the plant species. E
 
 [Three-seed results and transfer limitations](Tiny-AI-Coffee-Doctor/reports/Phase27/RESULTS.md) · [QA](Tiny-AI-Coffee-Doctor/reports/Phase27/FINAL_APPLICATION_QA.md) · [Release notes](Tiny-AI-Coffee-Doctor/reports/Phase27/FINAL_RELEASE_NOTES.md) · [Sources](Tiny-AI-Coffee-Doctor/reports/Phase27/REFERENCES.md)
 
+[Latest aggregate development evidence](Tiny-AI-Coffee-Doctor/reports/Conference_IntelliSecAI_2027/README.md) · [Reproduce the published metrics and benchmarks](Tiny-AI-Coffee-Doctor/reports/Item4/REPRODUCIBILITY.md)
+
 ## Run the educational demo
 
 Use 64-bit Python 3.12. From this repository on Windows PowerShell:
