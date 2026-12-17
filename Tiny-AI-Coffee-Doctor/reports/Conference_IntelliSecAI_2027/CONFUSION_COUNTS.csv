@@ -1,0 +1,951 @@
+dataset,model,seed,split,actual,predicted,count
+BRACOL,MobileNetV3-Small FP32,1407,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small FP32,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Miner,Miner,48
+BRACOL,MobileNetV3-Small FP32,1407,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Miner,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1407,development,Miner,Phoma,1
+BRACOL,MobileNetV3-Small FP32,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small FP32,1407,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Rust,Rust,53
+BRACOL,MobileNetV3-Small FP32,1407,development,Rust,Cercospora,2
+BRACOL,MobileNetV3-Small FP32,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small FP32,1407,development,Cercospora,Rust,9
+BRACOL,MobileNetV3-Small FP32,1407,development,Cercospora,Cercospora,3
+BRACOL,MobileNetV3-Small FP32,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small FP32,1407,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small FP32,1407,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small FP32,1407,development,Phoma,Phoma,48
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Miner,46
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Rust,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Cercospora,3
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Rust,54
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Cercospora,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Rust,7
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Phoma,46
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Miner,46
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Rust,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Rust,54
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Cercospora,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Rust,7
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Phoma,46
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Miner,46
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Rust,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Cercospora,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Phoma,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Rust,54
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Cercospora,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Rust,10
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Phoma,48
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Healthy,Healthy,417
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Healthy,Rust,4
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Healthy,Cercospora,18
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Healthy,Phoma,60
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Rust,Healthy,71
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Rust,Miner,18
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Rust,Rust,191
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Rust,Cercospora,123
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Rust,Phoma,96
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1407,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Healthy,448
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Miner,3
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Rust,27
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Cercospora,6
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Healthy,Phoma,15
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Healthy,59
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Miner,51
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Rust,330
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Cercospora,58
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Rust,Phoma,1
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1407,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Healthy,449
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Miner,3
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Rust,26
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Cercospora,6
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Healthy,Phoma,15
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Healthy,61
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Miner,52
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Rust,329
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Cercospora,56
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Rust,Phoma,1
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1407,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Healthy,465
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Cercospora,7
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Healthy,Phoma,27
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Healthy,85
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Miner,56
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Rust,179
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Cercospora,126
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Rust,Phoma,53
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1407,development,Phoma,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small FP32,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Miner,Healthy,1
+BRACOL,MobileNetV3-Small FP32,1408,development,Miner,Miner,43
+BRACOL,MobileNetV3-Small FP32,1408,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Miner,Cercospora,4
+BRACOL,MobileNetV3-Small FP32,1408,development,Miner,Phoma,2
+BRACOL,MobileNetV3-Small FP32,1408,development,Rust,Healthy,3
+BRACOL,MobileNetV3-Small FP32,1408,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Rust,Rust,45
+BRACOL,MobileNetV3-Small FP32,1408,development,Rust,Cercospora,8
+BRACOL,MobileNetV3-Small FP32,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Cercospora,Healthy,2
+BRACOL,MobileNetV3-Small FP32,1408,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small FP32,1408,development,Cercospora,Rust,1
+BRACOL,MobileNetV3-Small FP32,1408,development,Cercospora,Cercospora,8
+BRACOL,MobileNetV3-Small FP32,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Phoma,Healthy,1
+BRACOL,MobileNetV3-Small FP32,1408,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small FP32,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Phoma,Cercospora,0
+BRACOL,MobileNetV3-Small FP32,1408,development,Phoma,Phoma,50
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Miner,42
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Phoma,3
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Rust,51
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Rust,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Phoma,48
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Miner,43
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Phoma,3
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Rust,51
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Rust,6
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Cercospora,4
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Phoma,48
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Miner,45
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Phoma,3
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Healthy,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Rust,48
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Cercospora,6
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Healthy,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Rust,5
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Cercospora,6
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Cercospora,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Phoma,50
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Healthy,Healthy,493
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Healthy,Miner,2
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Healthy,Rust,3
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Healthy,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Healthy,Phoma,1
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Rust,Healthy,156
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Rust,Miner,38
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Rust,Rust,298
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Rust,Cercospora,2
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Rust,Phoma,5
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1408,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Healthy,498
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Healthy,Phoma,1
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Healthy,164
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Miner,11
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Rust,314
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Cercospora,2
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Rust,Phoma,8
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1408,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Healthy,498
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Healthy,Phoma,1
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Healthy,164
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Miner,11
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Rust,314
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Cercospora,2
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Rust,Phoma,8
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1408,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Healthy,498
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Rust,1
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Healthy,169
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Miner,29
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Rust,289
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Cercospora,3
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Rust,Phoma,9
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1408,development,Phoma,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small FP32,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Miner,Miner,48
+BRACOL,MobileNetV3-Small FP32,1409,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Miner,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Miner,Phoma,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Rust,Miner,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Rust,Rust,49
+BRACOL,MobileNetV3-Small FP32,1409,development,Rust,Cercospora,5
+BRACOL,MobileNetV3-Small FP32,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Cercospora,Rust,8
+BRACOL,MobileNetV3-Small FP32,1409,development,Cercospora,Cercospora,4
+BRACOL,MobileNetV3-Small FP32,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small FP32,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small FP32,1409,development,Phoma,Cercospora,1
+BRACOL,MobileNetV3-Small FP32,1409,development,Phoma,Phoma,50
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Miner,47
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Rust,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Miner,1
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Rust,49
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Rust,6
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Phoma,49
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Miner,47
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Rust,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Miner,1
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Rust,49
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Miner,3
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Rust,5
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Cercospora,5
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Phoma,49
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Healthy,45
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Miner,48
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Miner,1
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Rust,52
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Cercospora,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Rust,7
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Cercospora,4
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Cercospora,0
+BRACOL,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Phoma,51
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Healthy,Healthy,462
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Healthy,Rust,2
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Healthy,Cercospora,33
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Healthy,Phoma,2
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Rust,Healthy,85
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Rust,Miner,141
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Rust,Rust,82
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Rust,Cercospora,186
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Rust,Phoma,5
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small FP32,1409,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Healthy,355
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Miner,8
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Rust,7
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Cercospora,129
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Healthy,32
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Miner,157
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Rust,48
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Cercospora,262
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Rust,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM FP32,1409,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Healthy,359
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Miner,8
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Rust,5
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Cercospora,127
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Healthy,32
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Miner,162
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Rust,49
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Cercospora,256
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Rust,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + CBAM selective INT8 QDQ,1409,development,Phoma,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Healthy,439
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Miner,2
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Rust,2
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Cercospora,56
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Healthy,66
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Miner,164
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Rust,74
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Cercospora,194
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Rust,Phoma,1
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small + channel attention FP32,1409,development,Phoma,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Miner,48
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Phoma,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Rust,53
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Cercospora,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Rust,9
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Cercospora,3
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Miner,3
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Cercospora,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Phoma,48
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Healthy,416
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Rust,5
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Cercospora,18
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Healthy,Phoma,60
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Healthy,71
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Miner,18
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Rust,195
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Cercospora,123
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Rust,Phoma,92
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1407,development,Phoma,Phoma,0
+BRACOL,MobileNetV2 FP32,1407,development,Healthy,Healthy,46
+BRACOL,MobileNetV2 FP32,1407,development,Healthy,Miner,0
+BRACOL,MobileNetV2 FP32,1407,development,Healthy,Rust,0
+BRACOL,MobileNetV2 FP32,1407,development,Healthy,Cercospora,1
+BRACOL,MobileNetV2 FP32,1407,development,Healthy,Phoma,0
+BRACOL,MobileNetV2 FP32,1407,development,Miner,Healthy,1
+BRACOL,MobileNetV2 FP32,1407,development,Miner,Miner,47
+BRACOL,MobileNetV2 FP32,1407,development,Miner,Rust,0
+BRACOL,MobileNetV2 FP32,1407,development,Miner,Cercospora,1
+BRACOL,MobileNetV2 FP32,1407,development,Miner,Phoma,1
+BRACOL,MobileNetV2 FP32,1407,development,Rust,Healthy,1
+BRACOL,MobileNetV2 FP32,1407,development,Rust,Miner,0
+BRACOL,MobileNetV2 FP32,1407,development,Rust,Rust,54
+BRACOL,MobileNetV2 FP32,1407,development,Rust,Cercospora,1
+BRACOL,MobileNetV2 FP32,1407,development,Rust,Phoma,0
+BRACOL,MobileNetV2 FP32,1407,development,Cercospora,Healthy,1
+BRACOL,MobileNetV2 FP32,1407,development,Cercospora,Miner,3
+BRACOL,MobileNetV2 FP32,1407,development,Cercospora,Rust,2
+BRACOL,MobileNetV2 FP32,1407,development,Cercospora,Cercospora,7
+BRACOL,MobileNetV2 FP32,1407,development,Cercospora,Phoma,0
+BRACOL,MobileNetV2 FP32,1407,development,Phoma,Healthy,0
+BRACOL,MobileNetV2 FP32,1407,development,Phoma,Miner,4
+BRACOL,MobileNetV2 FP32,1407,development,Phoma,Rust,1
+BRACOL,MobileNetV2 FP32,1407,development,Phoma,Cercospora,2
+BRACOL,MobileNetV2 FP32,1407,development,Phoma,Phoma,46
+PeruPhyto,MobileNetV2 FP32,1407,development,Healthy,Healthy,54
+PeruPhyto,MobileNetV2 FP32,1407,development,Healthy,Miner,115
+PeruPhyto,MobileNetV2 FP32,1407,development,Healthy,Rust,14
+PeruPhyto,MobileNetV2 FP32,1407,development,Healthy,Cercospora,316
+PeruPhyto,MobileNetV2 FP32,1407,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Miner,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Miner,Miner,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Miner,Rust,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Miner,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Rust,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Rust,Miner,72
+PeruPhyto,MobileNetV2 FP32,1407,development,Rust,Rust,364
+PeruPhyto,MobileNetV2 FP32,1407,development,Rust,Cercospora,62
+PeruPhyto,MobileNetV2 FP32,1407,development,Rust,Phoma,1
+PeruPhyto,MobileNetV2 FP32,1407,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Phoma,Miner,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Phoma,Rust,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1407,development,Phoma,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Healthy,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Miner,43
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Cercospora,4
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Phoma,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Healthy,3
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Miner,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Rust,45
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Cercospora,8
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Healthy,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Miner,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Rust,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Cercospora,8
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Healthy,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Cercospora,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Phoma,50
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Healthy,494
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Miner,1
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Rust,3
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Healthy,Phoma,1
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Healthy,160
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Miner,38
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Rust,294
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Cercospora,2
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Rust,Phoma,5
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1408,development,Phoma,Phoma,0
+BRACOL,MobileNetV2 FP32,1408,development,Healthy,Healthy,46
+BRACOL,MobileNetV2 FP32,1408,development,Healthy,Miner,0
+BRACOL,MobileNetV2 FP32,1408,development,Healthy,Rust,0
+BRACOL,MobileNetV2 FP32,1408,development,Healthy,Cercospora,1
+BRACOL,MobileNetV2 FP32,1408,development,Healthy,Phoma,0
+BRACOL,MobileNetV2 FP32,1408,development,Miner,Healthy,1
+BRACOL,MobileNetV2 FP32,1408,development,Miner,Miner,47
+BRACOL,MobileNetV2 FP32,1408,development,Miner,Rust,0
+BRACOL,MobileNetV2 FP32,1408,development,Miner,Cercospora,1
+BRACOL,MobileNetV2 FP32,1408,development,Miner,Phoma,1
+BRACOL,MobileNetV2 FP32,1408,development,Rust,Healthy,1
+BRACOL,MobileNetV2 FP32,1408,development,Rust,Miner,0
+BRACOL,MobileNetV2 FP32,1408,development,Rust,Rust,54
+BRACOL,MobileNetV2 FP32,1408,development,Rust,Cercospora,1
+BRACOL,MobileNetV2 FP32,1408,development,Rust,Phoma,0
+BRACOL,MobileNetV2 FP32,1408,development,Cercospora,Healthy,0
+BRACOL,MobileNetV2 FP32,1408,development,Cercospora,Miner,0
+BRACOL,MobileNetV2 FP32,1408,development,Cercospora,Rust,3
+BRACOL,MobileNetV2 FP32,1408,development,Cercospora,Cercospora,10
+BRACOL,MobileNetV2 FP32,1408,development,Cercospora,Phoma,0
+BRACOL,MobileNetV2 FP32,1408,development,Phoma,Healthy,0
+BRACOL,MobileNetV2 FP32,1408,development,Phoma,Miner,2
+BRACOL,MobileNetV2 FP32,1408,development,Phoma,Rust,0
+BRACOL,MobileNetV2 FP32,1408,development,Phoma,Cercospora,0
+BRACOL,MobileNetV2 FP32,1408,development,Phoma,Phoma,51
+PeruPhyto,MobileNetV2 FP32,1408,development,Healthy,Healthy,493
+PeruPhyto,MobileNetV2 FP32,1408,development,Healthy,Miner,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Healthy,Rust,5
+PeruPhyto,MobileNetV2 FP32,1408,development,Healthy,Cercospora,1
+PeruPhyto,MobileNetV2 FP32,1408,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Miner,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Miner,Miner,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Miner,Rust,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Miner,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Rust,Healthy,32
+PeruPhyto,MobileNetV2 FP32,1408,development,Rust,Miner,5
+PeruPhyto,MobileNetV2 FP32,1408,development,Rust,Rust,454
+PeruPhyto,MobileNetV2 FP32,1408,development,Rust,Cercospora,8
+PeruPhyto,MobileNetV2 FP32,1408,development,Rust,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Phoma,Miner,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Phoma,Rust,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1408,development,Phoma,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Healthy,46
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Miner,48
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Phoma,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Healthy,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Miner,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Rust,49
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Cercospora,4
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Miner,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Rust,8
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Cercospora,4
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Miner,2
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Cercospora,1
+BRACOL,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Phoma,50
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Healthy,463
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Rust,2
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Cercospora,32
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Healthy,Phoma,2
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Healthy,85
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Miner,142
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Rust,86
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Cercospora,182
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Rust,Phoma,4
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV3-Small selective INT8 QDQ,1409,development,Phoma,Phoma,0
+BRACOL,MobileNetV2 FP32,1409,development,Healthy,Healthy,46
+BRACOL,MobileNetV2 FP32,1409,development,Healthy,Miner,0
+BRACOL,MobileNetV2 FP32,1409,development,Healthy,Rust,0
+BRACOL,MobileNetV2 FP32,1409,development,Healthy,Cercospora,1
+BRACOL,MobileNetV2 FP32,1409,development,Healthy,Phoma,0
+BRACOL,MobileNetV2 FP32,1409,development,Miner,Healthy,1
+BRACOL,MobileNetV2 FP32,1409,development,Miner,Miner,48
+BRACOL,MobileNetV2 FP32,1409,development,Miner,Rust,0
+BRACOL,MobileNetV2 FP32,1409,development,Miner,Cercospora,0
+BRACOL,MobileNetV2 FP32,1409,development,Miner,Phoma,1
+BRACOL,MobileNetV2 FP32,1409,development,Rust,Healthy,1
+BRACOL,MobileNetV2 FP32,1409,development,Rust,Miner,2
+BRACOL,MobileNetV2 FP32,1409,development,Rust,Rust,52
+BRACOL,MobileNetV2 FP32,1409,development,Rust,Cercospora,1
+BRACOL,MobileNetV2 FP32,1409,development,Rust,Phoma,0
+BRACOL,MobileNetV2 FP32,1409,development,Cercospora,Healthy,1
+BRACOL,MobileNetV2 FP32,1409,development,Cercospora,Miner,5
+BRACOL,MobileNetV2 FP32,1409,development,Cercospora,Rust,1
+BRACOL,MobileNetV2 FP32,1409,development,Cercospora,Cercospora,6
+BRACOL,MobileNetV2 FP32,1409,development,Cercospora,Phoma,0
+BRACOL,MobileNetV2 FP32,1409,development,Phoma,Healthy,0
+BRACOL,MobileNetV2 FP32,1409,development,Phoma,Miner,4
+BRACOL,MobileNetV2 FP32,1409,development,Phoma,Rust,0
+BRACOL,MobileNetV2 FP32,1409,development,Phoma,Cercospora,1
+BRACOL,MobileNetV2 FP32,1409,development,Phoma,Phoma,48
+PeruPhyto,MobileNetV2 FP32,1409,development,Healthy,Healthy,498
+PeruPhyto,MobileNetV2 FP32,1409,development,Healthy,Miner,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Healthy,Rust,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Healthy,Cercospora,1
+PeruPhyto,MobileNetV2 FP32,1409,development,Healthy,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Miner,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Miner,Miner,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Miner,Rust,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Miner,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Miner,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Rust,Healthy,57
+PeruPhyto,MobileNetV2 FP32,1409,development,Rust,Miner,121
+PeruPhyto,MobileNetV2 FP32,1409,development,Rust,Rust,299
+PeruPhyto,MobileNetV2 FP32,1409,development,Rust,Cercospora,6
+PeruPhyto,MobileNetV2 FP32,1409,development,Rust,Phoma,16
+PeruPhyto,MobileNetV2 FP32,1409,development,Cercospora,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Cercospora,Miner,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Cercospora,Rust,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Cercospora,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Cercospora,Phoma,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Phoma,Healthy,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Phoma,Miner,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Phoma,Rust,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Phoma,Cercospora,0
+PeruPhyto,MobileNetV2 FP32,1409,development,Phoma,Phoma,0
+BRACOL,Training-only majority,deterministic,development,Healthy,Healthy,0
+BRACOL,Training-only majority,deterministic,development,Healthy,Miner,47
+BRACOL,Training-only majority,deterministic,development,Healthy,Rust,0
+BRACOL,Training-only majority,deterministic,development,Healthy,Cercospora,0
+BRACOL,Training-only majority,deterministic,development,Healthy,Phoma,0
+BRACOL,Training-only majority,deterministic,development,Miner,Healthy,0
+BRACOL,Training-only majority,deterministic,development,Miner,Miner,50
+BRACOL,Training-only majority,deterministic,development,Miner,Rust,0
+BRACOL,Training-only majority,deterministic,development,Miner,Cercospora,0
+BRACOL,Training-only majority,deterministic,development,Miner,Phoma,0
+BRACOL,Training-only majority,deterministic,development,Rust,Healthy,0
+BRACOL,Training-only majority,deterministic,development,Rust,Miner,56
+BRACOL,Training-only majority,deterministic,development,Rust,Rust,0
+BRACOL,Training-only majority,deterministic,development,Rust,Cercospora,0
+BRACOL,Training-only majority,deterministic,development,Rust,Phoma,0
+BRACOL,Training-only majority,deterministic,development,Cercospora,Healthy,0
+BRACOL,Training-only majority,deterministic,development,Cercospora,Miner,13
+BRACOL,Training-only majority,deterministic,development,Cercospora,Rust,0
+BRACOL,Training-only majority,deterministic,development,Cercospora,Cercospora,0
+BRACOL,Training-only majority,deterministic,development,Cercospora,Phoma,0
+BRACOL,Training-only majority,deterministic,development,Phoma,Healthy,0
+BRACOL,Training-only majority,deterministic,development,Phoma,Miner,53
+BRACOL,Training-only majority,deterministic,development,Phoma,Rust,0
+BRACOL,Training-only majority,deterministic,development,Phoma,Cercospora,0
+BRACOL,Training-only majority,deterministic,development,Phoma,Phoma,0
+PeruPhyto,Training-only majority,deterministic,development,Healthy,Healthy,0
+PeruPhyto,Training-only majority,deterministic,development,Healthy,Miner,499
+PeruPhyto,Training-only majority,deterministic,development,Healthy,Rust,0
+PeruPhyto,Training-only majority,deterministic,development,Healthy,Cercospora,0
+PeruPhyto,Training-only majority,deterministic,development,Healthy,Phoma,0
+PeruPhyto,Training-only majority,deterministic,development,Miner,Healthy,0
+PeruPhyto,Training-only majority,deterministic,development,Miner,Miner,0
+PeruPhyto,Training-only majority,deterministic,development,Miner,Rust,0
+PeruPhyto,Training-only majority,deterministic,development,Miner,Cercospora,0
+PeruPhyto,Training-only majority,deterministic,development,Miner,Phoma,0
+PeruPhyto,Training-only majority,deterministic,development,Rust,Healthy,0
+PeruPhyto,Training-only majority,deterministic,development,Rust,Miner,499
+PeruPhyto,Training-only majority,deterministic,development,Rust,Rust,0
+PeruPhyto,Training-only majority,deterministic,development,Rust,Cercospora,0
+PeruPhyto,Training-only majority,deterministic,development,Rust,Phoma,0
+PeruPhyto,Training-only majority,deterministic,development,Cercospora,Healthy,0
+PeruPhyto,Training-only majority,deterministic,development,Cercospora,Miner,0
+PeruPhyto,Training-only majority,deterministic,development,Cercospora,Rust,0
+PeruPhyto,Training-only majority,deterministic,development,Cercospora,Cercospora,0
+PeruPhyto,Training-only majority,deterministic,development,Cercospora,Phoma,0
+PeruPhyto,Training-only majority,deterministic,development,Phoma,Healthy,0
+PeruPhyto,Training-only majority,deterministic,development,Phoma,Miner,0
+PeruPhyto,Training-only majority,deterministic,development,Phoma,Rust,0
+PeruPhyto,Training-only majority,deterministic,development,Phoma,Cercospora,0
+PeruPhyto,Training-only majority,deterministic,development,Phoma,Phoma,0
