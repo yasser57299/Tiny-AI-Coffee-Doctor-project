@@ -19,3 +19,6 @@ The technical evidence is public. The course packet and student identifiers are 
 ## Later verification
 
 The [Item 4 evidence verifier](../Item4/REPRODUCIBILITY.md) checks the archived Item 3 CPU figures and the expanded development metrics from aggregate inputs. The [conference evidence supplement](../Conference_IntelliSecAI_2027/README.md) contains the subsequent baselines and controlled CPU replay and does not replace the Item 3 historical comparisons.
+
+
+[Later approved reserve results](../Final_Reserved_Test/README.md) are reported separately and do not change the preliminary results in this milestone.

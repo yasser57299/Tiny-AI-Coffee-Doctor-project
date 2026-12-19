@@ -19,3 +19,6 @@ Publisher BRACOL identity metadata revealed earlier development exposure. The su
 The replay configuration, efficiency table and raw timings describe the CPU repeat. The same synthetic tensor, eight isolated workers per graph, 50 warmups and 200 timed calls per worker were used. Seed 1407 is the efficiency reference. Use this directory's [benchmark worker](benchmark_memory.py) and verify authorized local graph hashes against FROZEN_MODEL_HASHES.csv. Macro-F1 SD is across seeds. The operation proxy is twice logical convolution/linear MACs. The generic final evaluation runner requires a separately approved test manifest and protocol seal. The university and conference manuscripts are maintained outside the public repository.
 
 Recompute the released metric and CPU tables with the [standard-library evidence verifier](../Item4/REPRODUCIBILITY.md), which uses only aggregate counts and stored worker logs. Treat the original benchmark and controlled replay as separate sessions.
+
+
+Subsequent approval and scoring applied only to the [502-image JMuBEN/JMuBEN2 reserve](../Final_Reserved_Test/README.md). This directory retains the prior development split and protocol record.

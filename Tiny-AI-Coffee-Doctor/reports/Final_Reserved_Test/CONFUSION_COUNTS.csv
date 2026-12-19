@@ -1,0 +1,476 @@
+model,seed,actual,predicted,count
+M0,1407,Healthy,Healthy,11
+M0,1407,Healthy,Miner,0
+M0,1407,Healthy,Rust,0
+M0,1407,Healthy,Cercospora,0
+M0,1407,Healthy,Phoma,0
+M0,1407,Miner,Healthy,0
+M0,1407,Miner,Miner,187
+M0,1407,Miner,Rust,0
+M0,1407,Miner,Cercospora,2
+M0,1407,Miner,Phoma,6
+M0,1407,Rust,Healthy,0
+M0,1407,Rust,Miner,0
+M0,1407,Rust,Rust,148
+M0,1407,Rust,Cercospora,0
+M0,1407,Rust,Phoma,0
+M0,1407,Cercospora,Healthy,0
+M0,1407,Cercospora,Miner,0
+M0,1407,Cercospora,Rust,0
+M0,1407,Cercospora,Cercospora,45
+M0,1407,Cercospora,Phoma,0
+M0,1407,Phoma,Healthy,0
+M0,1407,Phoma,Miner,0
+M0,1407,Phoma,Rust,0
+M0,1407,Phoma,Cercospora,0
+M0,1407,Phoma,Phoma,103
+M1,1407,Healthy,Healthy,11
+M1,1407,Healthy,Miner,0
+M1,1407,Healthy,Rust,0
+M1,1407,Healthy,Cercospora,0
+M1,1407,Healthy,Phoma,0
+M1,1407,Miner,Healthy,0
+M1,1407,Miner,Miner,188
+M1,1407,Miner,Rust,0
+M1,1407,Miner,Cercospora,0
+M1,1407,Miner,Phoma,7
+M1,1407,Rust,Healthy,0
+M1,1407,Rust,Miner,0
+M1,1407,Rust,Rust,148
+M1,1407,Rust,Cercospora,0
+M1,1407,Rust,Phoma,0
+M1,1407,Cercospora,Healthy,0
+M1,1407,Cercospora,Miner,0
+M1,1407,Cercospora,Rust,0
+M1,1407,Cercospora,Cercospora,45
+M1,1407,Cercospora,Phoma,0
+M1,1407,Phoma,Healthy,0
+M1,1407,Phoma,Miner,0
+M1,1407,Phoma,Rust,0
+M1,1407,Phoma,Cercospora,0
+M1,1407,Phoma,Phoma,103
+M2,1407,Healthy,Healthy,11
+M2,1407,Healthy,Miner,0
+M2,1407,Healthy,Rust,0
+M2,1407,Healthy,Cercospora,0
+M2,1407,Healthy,Phoma,0
+M2,1407,Miner,Healthy,0
+M2,1407,Miner,Miner,188
+M2,1407,Miner,Rust,0
+M2,1407,Miner,Cercospora,0
+M2,1407,Miner,Phoma,7
+M2,1407,Rust,Healthy,0
+M2,1407,Rust,Miner,0
+M2,1407,Rust,Rust,148
+M2,1407,Rust,Cercospora,0
+M2,1407,Rust,Phoma,0
+M2,1407,Cercospora,Healthy,0
+M2,1407,Cercospora,Miner,0
+M2,1407,Cercospora,Rust,0
+M2,1407,Cercospora,Cercospora,45
+M2,1407,Cercospora,Phoma,0
+M2,1407,Phoma,Healthy,0
+M2,1407,Phoma,Miner,0
+M2,1407,Phoma,Rust,0
+M2,1407,Phoma,Cercospora,0
+M2,1407,Phoma,Phoma,103
+E4,1407,Healthy,Healthy,11
+E4,1407,Healthy,Miner,0
+E4,1407,Healthy,Rust,0
+E4,1407,Healthy,Cercospora,0
+E4,1407,Healthy,Phoma,0
+E4,1407,Miner,Healthy,0
+E4,1407,Miner,Miner,189
+E4,1407,Miner,Rust,0
+E4,1407,Miner,Cercospora,0
+E4,1407,Miner,Phoma,6
+E4,1407,Rust,Healthy,0
+E4,1407,Rust,Miner,0
+E4,1407,Rust,Rust,148
+E4,1407,Rust,Cercospora,0
+E4,1407,Rust,Phoma,0
+E4,1407,Cercospora,Healthy,0
+E4,1407,Cercospora,Miner,0
+E4,1407,Cercospora,Rust,0
+E4,1407,Cercospora,Cercospora,45
+E4,1407,Cercospora,Phoma,0
+E4,1407,Phoma,Healthy,0
+E4,1407,Phoma,Miner,0
+E4,1407,Phoma,Rust,0
+E4,1407,Phoma,Cercospora,0
+E4,1407,Phoma,Phoma,103
+M0 INT8,1407,Healthy,Healthy,11
+M0 INT8,1407,Healthy,Miner,0
+M0 INT8,1407,Healthy,Rust,0
+M0 INT8,1407,Healthy,Cercospora,0
+M0 INT8,1407,Healthy,Phoma,0
+M0 INT8,1407,Miner,Healthy,0
+M0 INT8,1407,Miner,Miner,187
+M0 INT8,1407,Miner,Rust,0
+M0 INT8,1407,Miner,Cercospora,2
+M0 INT8,1407,Miner,Phoma,6
+M0 INT8,1407,Rust,Healthy,0
+M0 INT8,1407,Rust,Miner,0
+M0 INT8,1407,Rust,Rust,148
+M0 INT8,1407,Rust,Cercospora,0
+M0 INT8,1407,Rust,Phoma,0
+M0 INT8,1407,Cercospora,Healthy,0
+M0 INT8,1407,Cercospora,Miner,0
+M0 INT8,1407,Cercospora,Rust,0
+M0 INT8,1407,Cercospora,Cercospora,45
+M0 INT8,1407,Cercospora,Phoma,0
+M0 INT8,1407,Phoma,Healthy,0
+M0 INT8,1407,Phoma,Miner,0
+M0 INT8,1407,Phoma,Rust,0
+M0 INT8,1407,Phoma,Cercospora,0
+M0 INT8,1407,Phoma,Phoma,103
+MobileNetV2,1407,Healthy,Healthy,11
+MobileNetV2,1407,Healthy,Miner,0
+MobileNetV2,1407,Healthy,Rust,0
+MobileNetV2,1407,Healthy,Cercospora,0
+MobileNetV2,1407,Healthy,Phoma,0
+MobileNetV2,1407,Miner,Healthy,0
+MobileNetV2,1407,Miner,Miner,174
+MobileNetV2,1407,Miner,Rust,0
+MobileNetV2,1407,Miner,Cercospora,1
+MobileNetV2,1407,Miner,Phoma,20
+MobileNetV2,1407,Rust,Healthy,0
+MobileNetV2,1407,Rust,Miner,0
+MobileNetV2,1407,Rust,Rust,148
+MobileNetV2,1407,Rust,Cercospora,0
+MobileNetV2,1407,Rust,Phoma,0
+MobileNetV2,1407,Cercospora,Healthy,0
+MobileNetV2,1407,Cercospora,Miner,0
+MobileNetV2,1407,Cercospora,Rust,0
+MobileNetV2,1407,Cercospora,Cercospora,45
+MobileNetV2,1407,Cercospora,Phoma,0
+MobileNetV2,1407,Phoma,Healthy,0
+MobileNetV2,1407,Phoma,Miner,0
+MobileNetV2,1407,Phoma,Rust,0
+MobileNetV2,1407,Phoma,Cercospora,0
+MobileNetV2,1407,Phoma,Phoma,103
+M0,1408,Healthy,Healthy,11
+M0,1408,Healthy,Miner,0
+M0,1408,Healthy,Rust,0
+M0,1408,Healthy,Cercospora,0
+M0,1408,Healthy,Phoma,0
+M0,1408,Miner,Healthy,0
+M0,1408,Miner,Miner,184
+M0,1408,Miner,Rust,0
+M0,1408,Miner,Cercospora,3
+M0,1408,Miner,Phoma,8
+M0,1408,Rust,Healthy,0
+M0,1408,Rust,Miner,0
+M0,1408,Rust,Rust,147
+M0,1408,Rust,Cercospora,1
+M0,1408,Rust,Phoma,0
+M0,1408,Cercospora,Healthy,0
+M0,1408,Cercospora,Miner,0
+M0,1408,Cercospora,Rust,0
+M0,1408,Cercospora,Cercospora,45
+M0,1408,Cercospora,Phoma,0
+M0,1408,Phoma,Healthy,0
+M0,1408,Phoma,Miner,1
+M0,1408,Phoma,Rust,0
+M0,1408,Phoma,Cercospora,2
+M0,1408,Phoma,Phoma,100
+M1,1408,Healthy,Healthy,11
+M1,1408,Healthy,Miner,0
+M1,1408,Healthy,Rust,0
+M1,1408,Healthy,Cercospora,0
+M1,1408,Healthy,Phoma,0
+M1,1408,Miner,Healthy,0
+M1,1408,Miner,Miner,188
+M1,1408,Miner,Rust,0
+M1,1408,Miner,Cercospora,1
+M1,1408,Miner,Phoma,6
+M1,1408,Rust,Healthy,0
+M1,1408,Rust,Miner,0
+M1,1408,Rust,Rust,148
+M1,1408,Rust,Cercospora,0
+M1,1408,Rust,Phoma,0
+M1,1408,Cercospora,Healthy,0
+M1,1408,Cercospora,Miner,0
+M1,1408,Cercospora,Rust,0
+M1,1408,Cercospora,Cercospora,45
+M1,1408,Cercospora,Phoma,0
+M1,1408,Phoma,Healthy,0
+M1,1408,Phoma,Miner,1
+M1,1408,Phoma,Rust,0
+M1,1408,Phoma,Cercospora,0
+M1,1408,Phoma,Phoma,102
+M2,1408,Healthy,Healthy,11
+M2,1408,Healthy,Miner,0
+M2,1408,Healthy,Rust,0
+M2,1408,Healthy,Cercospora,0
+M2,1408,Healthy,Phoma,0
+M2,1408,Miner,Healthy,0
+M2,1408,Miner,Miner,188
+M2,1408,Miner,Rust,0
+M2,1408,Miner,Cercospora,1
+M2,1408,Miner,Phoma,6
+M2,1408,Rust,Healthy,0
+M2,1408,Rust,Miner,0
+M2,1408,Rust,Rust,148
+M2,1408,Rust,Cercospora,0
+M2,1408,Rust,Phoma,0
+M2,1408,Cercospora,Healthy,0
+M2,1408,Cercospora,Miner,0
+M2,1408,Cercospora,Rust,0
+M2,1408,Cercospora,Cercospora,45
+M2,1408,Cercospora,Phoma,0
+M2,1408,Phoma,Healthy,0
+M2,1408,Phoma,Miner,1
+M2,1408,Phoma,Rust,0
+M2,1408,Phoma,Cercospora,0
+M2,1408,Phoma,Phoma,102
+E4,1408,Healthy,Healthy,11
+E4,1408,Healthy,Miner,0
+E4,1408,Healthy,Rust,0
+E4,1408,Healthy,Cercospora,0
+E4,1408,Healthy,Phoma,0
+E4,1408,Miner,Healthy,0
+E4,1408,Miner,Miner,189
+E4,1408,Miner,Rust,0
+E4,1408,Miner,Cercospora,0
+E4,1408,Miner,Phoma,6
+E4,1408,Rust,Healthy,0
+E4,1408,Rust,Miner,0
+E4,1408,Rust,Rust,148
+E4,1408,Rust,Cercospora,0
+E4,1408,Rust,Phoma,0
+E4,1408,Cercospora,Healthy,0
+E4,1408,Cercospora,Miner,0
+E4,1408,Cercospora,Rust,0
+E4,1408,Cercospora,Cercospora,45
+E4,1408,Cercospora,Phoma,0
+E4,1408,Phoma,Healthy,0
+E4,1408,Phoma,Miner,2
+E4,1408,Phoma,Rust,0
+E4,1408,Phoma,Cercospora,0
+E4,1408,Phoma,Phoma,101
+M0 INT8,1408,Healthy,Healthy,11
+M0 INT8,1408,Healthy,Miner,0
+M0 INT8,1408,Healthy,Rust,0
+M0 INT8,1408,Healthy,Cercospora,0
+M0 INT8,1408,Healthy,Phoma,0
+M0 INT8,1408,Miner,Healthy,0
+M0 INT8,1408,Miner,Miner,184
+M0 INT8,1408,Miner,Rust,0
+M0 INT8,1408,Miner,Cercospora,3
+M0 INT8,1408,Miner,Phoma,8
+M0 INT8,1408,Rust,Healthy,0
+M0 INT8,1408,Rust,Miner,0
+M0 INT8,1408,Rust,Rust,147
+M0 INT8,1408,Rust,Cercospora,1
+M0 INT8,1408,Rust,Phoma,0
+M0 INT8,1408,Cercospora,Healthy,0
+M0 INT8,1408,Cercospora,Miner,0
+M0 INT8,1408,Cercospora,Rust,0
+M0 INT8,1408,Cercospora,Cercospora,45
+M0 INT8,1408,Cercospora,Phoma,0
+M0 INT8,1408,Phoma,Healthy,0
+M0 INT8,1408,Phoma,Miner,1
+M0 INT8,1408,Phoma,Rust,0
+M0 INT8,1408,Phoma,Cercospora,2
+M0 INT8,1408,Phoma,Phoma,100
+MobileNetV2,1408,Healthy,Healthy,11
+MobileNetV2,1408,Healthy,Miner,0
+MobileNetV2,1408,Healthy,Rust,0
+MobileNetV2,1408,Healthy,Cercospora,0
+MobileNetV2,1408,Healthy,Phoma,0
+MobileNetV2,1408,Miner,Healthy,0
+MobileNetV2,1408,Miner,Miner,189
+MobileNetV2,1408,Miner,Rust,0
+MobileNetV2,1408,Miner,Cercospora,0
+MobileNetV2,1408,Miner,Phoma,6
+MobileNetV2,1408,Rust,Healthy,0
+MobileNetV2,1408,Rust,Miner,0
+MobileNetV2,1408,Rust,Rust,145
+MobileNetV2,1408,Rust,Cercospora,3
+MobileNetV2,1408,Rust,Phoma,0
+MobileNetV2,1408,Cercospora,Healthy,0
+MobileNetV2,1408,Cercospora,Miner,1
+MobileNetV2,1408,Cercospora,Rust,0
+MobileNetV2,1408,Cercospora,Cercospora,44
+MobileNetV2,1408,Cercospora,Phoma,0
+MobileNetV2,1408,Phoma,Healthy,0
+MobileNetV2,1408,Phoma,Miner,0
+MobileNetV2,1408,Phoma,Rust,0
+MobileNetV2,1408,Phoma,Cercospora,0
+MobileNetV2,1408,Phoma,Phoma,103
+M0,1409,Healthy,Healthy,11
+M0,1409,Healthy,Miner,0
+M0,1409,Healthy,Rust,0
+M0,1409,Healthy,Cercospora,0
+M0,1409,Healthy,Phoma,0
+M0,1409,Miner,Healthy,0
+M0,1409,Miner,Miner,189
+M0,1409,Miner,Rust,0
+M0,1409,Miner,Cercospora,0
+M0,1409,Miner,Phoma,6
+M0,1409,Rust,Healthy,0
+M0,1409,Rust,Miner,0
+M0,1409,Rust,Rust,148
+M0,1409,Rust,Cercospora,0
+M0,1409,Rust,Phoma,0
+M0,1409,Cercospora,Healthy,0
+M0,1409,Cercospora,Miner,0
+M0,1409,Cercospora,Rust,0
+M0,1409,Cercospora,Cercospora,45
+M0,1409,Cercospora,Phoma,0
+M0,1409,Phoma,Healthy,0
+M0,1409,Phoma,Miner,2
+M0,1409,Phoma,Rust,0
+M0,1409,Phoma,Cercospora,0
+M0,1409,Phoma,Phoma,101
+M1,1409,Healthy,Healthy,11
+M1,1409,Healthy,Miner,0
+M1,1409,Healthy,Rust,0
+M1,1409,Healthy,Cercospora,0
+M1,1409,Healthy,Phoma,0
+M1,1409,Miner,Healthy,0
+M1,1409,Miner,Miner,189
+M1,1409,Miner,Rust,0
+M1,1409,Miner,Cercospora,0
+M1,1409,Miner,Phoma,6
+M1,1409,Rust,Healthy,0
+M1,1409,Rust,Miner,0
+M1,1409,Rust,Rust,147
+M1,1409,Rust,Cercospora,1
+M1,1409,Rust,Phoma,0
+M1,1409,Cercospora,Healthy,0
+M1,1409,Cercospora,Miner,0
+M1,1409,Cercospora,Rust,0
+M1,1409,Cercospora,Cercospora,45
+M1,1409,Cercospora,Phoma,0
+M1,1409,Phoma,Healthy,0
+M1,1409,Phoma,Miner,1
+M1,1409,Phoma,Rust,0
+M1,1409,Phoma,Cercospora,0
+M1,1409,Phoma,Phoma,102
+M2,1409,Healthy,Healthy,11
+M2,1409,Healthy,Miner,0
+M2,1409,Healthy,Rust,0
+M2,1409,Healthy,Cercospora,0
+M2,1409,Healthy,Phoma,0
+M2,1409,Miner,Healthy,0
+M2,1409,Miner,Miner,189
+M2,1409,Miner,Rust,0
+M2,1409,Miner,Cercospora,0
+M2,1409,Miner,Phoma,6
+M2,1409,Rust,Healthy,0
+M2,1409,Rust,Miner,0
+M2,1409,Rust,Rust,147
+M2,1409,Rust,Cercospora,1
+M2,1409,Rust,Phoma,0
+M2,1409,Cercospora,Healthy,0
+M2,1409,Cercospora,Miner,0
+M2,1409,Cercospora,Rust,0
+M2,1409,Cercospora,Cercospora,45
+M2,1409,Cercospora,Phoma,0
+M2,1409,Phoma,Healthy,0
+M2,1409,Phoma,Miner,1
+M2,1409,Phoma,Rust,0
+M2,1409,Phoma,Cercospora,0
+M2,1409,Phoma,Phoma,102
+E4,1409,Healthy,Healthy,11
+E4,1409,Healthy,Miner,0
+E4,1409,Healthy,Rust,0
+E4,1409,Healthy,Cercospora,0
+E4,1409,Healthy,Phoma,0
+E4,1409,Miner,Healthy,0
+E4,1409,Miner,Miner,188
+E4,1409,Miner,Rust,0
+E4,1409,Miner,Cercospora,0
+E4,1409,Miner,Phoma,7
+E4,1409,Rust,Healthy,0
+E4,1409,Rust,Miner,0
+E4,1409,Rust,Rust,147
+E4,1409,Rust,Cercospora,1
+E4,1409,Rust,Phoma,0
+E4,1409,Cercospora,Healthy,0
+E4,1409,Cercospora,Miner,0
+E4,1409,Cercospora,Rust,0
+E4,1409,Cercospora,Cercospora,45
+E4,1409,Cercospora,Phoma,0
+E4,1409,Phoma,Healthy,0
+E4,1409,Phoma,Miner,1
+E4,1409,Phoma,Rust,0
+E4,1409,Phoma,Cercospora,0
+E4,1409,Phoma,Phoma,102
+M0 INT8,1409,Healthy,Healthy,11
+M0 INT8,1409,Healthy,Miner,0
+M0 INT8,1409,Healthy,Rust,0
+M0 INT8,1409,Healthy,Cercospora,0
+M0 INT8,1409,Healthy,Phoma,0
+M0 INT8,1409,Miner,Healthy,0
+M0 INT8,1409,Miner,Miner,189
+M0 INT8,1409,Miner,Rust,0
+M0 INT8,1409,Miner,Cercospora,0
+M0 INT8,1409,Miner,Phoma,6
+M0 INT8,1409,Rust,Healthy,0
+M0 INT8,1409,Rust,Miner,0
+M0 INT8,1409,Rust,Rust,148
+M0 INT8,1409,Rust,Cercospora,0
+M0 INT8,1409,Rust,Phoma,0
+M0 INT8,1409,Cercospora,Healthy,0
+M0 INT8,1409,Cercospora,Miner,0
+M0 INT8,1409,Cercospora,Rust,0
+M0 INT8,1409,Cercospora,Cercospora,45
+M0 INT8,1409,Cercospora,Phoma,0
+M0 INT8,1409,Phoma,Healthy,0
+M0 INT8,1409,Phoma,Miner,2
+M0 INT8,1409,Phoma,Rust,0
+M0 INT8,1409,Phoma,Cercospora,0
+M0 INT8,1409,Phoma,Phoma,101
+MobileNetV2,1409,Healthy,Healthy,11
+MobileNetV2,1409,Healthy,Miner,0
+MobileNetV2,1409,Healthy,Rust,0
+MobileNetV2,1409,Healthy,Cercospora,0
+MobileNetV2,1409,Healthy,Phoma,0
+MobileNetV2,1409,Miner,Healthy,0
+MobileNetV2,1409,Miner,Miner,189
+MobileNetV2,1409,Miner,Rust,0
+MobileNetV2,1409,Miner,Cercospora,0
+MobileNetV2,1409,Miner,Phoma,6
+MobileNetV2,1409,Rust,Healthy,0
+MobileNetV2,1409,Rust,Miner,1
+MobileNetV2,1409,Rust,Rust,144
+MobileNetV2,1409,Rust,Cercospora,3
+MobileNetV2,1409,Rust,Phoma,0
+MobileNetV2,1409,Cercospora,Healthy,0
+MobileNetV2,1409,Cercospora,Miner,0
+MobileNetV2,1409,Cercospora,Rust,0
+MobileNetV2,1409,Cercospora,Cercospora,45
+MobileNetV2,1409,Cercospora,Phoma,0
+MobileNetV2,1409,Phoma,Healthy,0
+MobileNetV2,1409,Phoma,Miner,1
+MobileNetV2,1409,Phoma,Rust,0
+MobileNetV2,1409,Phoma,Cercospora,0
+MobileNetV2,1409,Phoma,Phoma,102
+Majority,deterministic,Healthy,Healthy,0
+Majority,deterministic,Healthy,Miner,11
+Majority,deterministic,Healthy,Rust,0
+Majority,deterministic,Healthy,Cercospora,0
+Majority,deterministic,Healthy,Phoma,0
+Majority,deterministic,Miner,Healthy,0
+Majority,deterministic,Miner,Miner,195
+Majority,deterministic,Miner,Rust,0
+Majority,deterministic,Miner,Cercospora,0
+Majority,deterministic,Miner,Phoma,0
+Majority,deterministic,Rust,Healthy,0
+Majority,deterministic,Rust,Miner,148
+Majority,deterministic,Rust,Rust,0
+Majority,deterministic,Rust,Cercospora,0
+Majority,deterministic,Rust,Phoma,0
+Majority,deterministic,Cercospora,Healthy,0
+Majority,deterministic,Cercospora,Miner,45
+Majority,deterministic,Cercospora,Rust,0
+Majority,deterministic,Cercospora,Cercospora,0
+Majority,deterministic,Cercospora,Phoma,0
+Majority,deterministic,Phoma,Healthy,0
+Majority,deterministic,Phoma,Miner,103
+Majority,deterministic,Phoma,Rust,0
+Majority,deterministic,Phoma,Cercospora,0
+Majority,deterministic,Phoma,Phoma,0
