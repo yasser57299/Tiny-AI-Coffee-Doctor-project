@@ -1,0 +1,49 @@
+{
+  "approved_test_split_seed": 42,
+  "source": "JMuBEN and JMuBEN2",
+  "original_n": 558,
+  "excluded_n": 56,
+  "retained_n": 502,
+  "original_manifest_sha256": "29545484a5d046cf92cda4bc424bae53d8dd867ec493631c2089c7e8159a4451",
+  "approved_manifest_sha256": "cbc1a703802c2c51fd2f869ab59186026ef260a2e87a7fac1a18cf38bda180ac",
+  "before": {
+    "Healthy": 11,
+    "Miner": 243,
+    "Rust": 156,
+    "Cercospora": 45,
+    "Phoma": 103
+  },
+  "excluded": {
+    "Miner": 48,
+    "Rust": 8
+  },
+  "after": {
+    "Healthy": 11,
+    "Miner": 195,
+    "Rust": 148,
+    "Cercospora": 45,
+    "Phoma": 103
+  },
+  "historical_phash_totals": {
+    "2": 56,
+    "4": 91,
+    "8": 164
+  },
+  "retained_phash_totals": {
+    "2": 0,
+    "4": 35,
+    "8": 108
+  },
+  "pHash_method": "Minimum Hamming distance between archived canonical pHashes and eligible historical train/validation records; threshold <=2 preapproved. The 4 and 8 thresholds are sensitivity checks only.",
+  "limitations": "Independent original-photo, leaf, plant and acquisition lineage is unresolved. Wider pHash hits are review candidates, not verified duplicates.",
+  "runner_sha256": "d5a7db08642126209957c5f098a0a525025daaece9654b7bc4d901d504416518",
+  "frozen_protocol_sha256": "4ab7a2abc8586a3286fdd8ed953cda8e50f9b2044eabf3d18f076f26b4329cbb",
+  "frozen_graph_manifest_sha256": "0775bbc637e8438768057da2689dfeb354dd6b00a0c21ef32408c0d9ce9bac17",
+  "versions": {
+    "python": "3.12.14",
+    "onnxruntime": "1.22.1",
+    "numpy": "2.2.6",
+    "pillow": "11.3.0"
+  },
+  "prepared_utc": "2026-12-19T13:03:11.134811+00:00"
+}

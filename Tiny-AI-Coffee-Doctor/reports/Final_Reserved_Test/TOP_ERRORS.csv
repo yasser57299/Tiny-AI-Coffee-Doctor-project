@@ -1,0 +1,46 @@
+model,seed,actual,predicted,n
+M0,1407,Miner,Phoma,6
+M0,1407,Miner,Cercospora,2
+M1,1407,Miner,Phoma,7
+M2,1407,Miner,Phoma,7
+E4,1407,Miner,Phoma,6
+M0 INT8,1407,Miner,Phoma,6
+M0 INT8,1407,Miner,Cercospora,2
+MobileNetV2,1407,Miner,Phoma,20
+MobileNetV2,1407,Miner,Cercospora,1
+M0,1408,Miner,Phoma,8
+M0,1408,Miner,Cercospora,3
+M0,1408,Phoma,Cercospora,2
+M1,1408,Miner,Phoma,6
+M1,1408,Phoma,Miner,1
+M1,1408,Miner,Cercospora,1
+M2,1408,Miner,Phoma,6
+M2,1408,Phoma,Miner,1
+M2,1408,Miner,Cercospora,1
+E4,1408,Miner,Phoma,6
+E4,1408,Phoma,Miner,2
+M0 INT8,1408,Miner,Phoma,8
+M0 INT8,1408,Miner,Cercospora,3
+M0 INT8,1408,Phoma,Cercospora,2
+MobileNetV2,1408,Miner,Phoma,6
+MobileNetV2,1408,Rust,Cercospora,3
+MobileNetV2,1408,Cercospora,Miner,1
+M0,1409,Miner,Phoma,6
+M0,1409,Phoma,Miner,2
+M1,1409,Miner,Phoma,6
+M1,1409,Rust,Cercospora,1
+M1,1409,Phoma,Miner,1
+M2,1409,Miner,Phoma,6
+M2,1409,Rust,Cercospora,1
+M2,1409,Phoma,Miner,1
+E4,1409,Miner,Phoma,7
+E4,1409,Rust,Cercospora,1
+E4,1409,Phoma,Miner,1
+M0 INT8,1409,Miner,Phoma,6
+M0 INT8,1409,Phoma,Miner,2
+MobileNetV2,1409,Miner,Phoma,6
+MobileNetV2,1409,Rust,Cercospora,3
+MobileNetV2,1409,Rust,Miner,1
+Majority,deterministic,Rust,Miner,148
+Majority,deterministic,Phoma,Miner,103
+Majority,deterministic,Cercospora,Miner,45

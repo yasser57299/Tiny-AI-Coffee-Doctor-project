@@ -62,3 +62,7 @@ E4 measures the effect of removing the spatial gate while retaining channel atte
 - Yasser Alassad
 - Umar Ayyash
 - Moataz Alahmadi
+
+## Approved 502-image reserve
+
+[Results, protocol, and aggregate reproduction](Tiny-AI-Coffee-Doctor/reports/Final_Reserved_Test/README.md). The frozen M2 reached 98.79% mean Macro-F1 (sample SD 0.16 percentage points) across three matched seeds. This is separate from BRACOL and PeruPhyto development and does not establish independent field performance.
